@@ -1,0 +1,1559 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>DIVERTEK Solutions | IT &amp; Cybersecurity Training Academy in Ottawa, Canada</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&amp;family=Outfit:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-fixed": "#d4e4fa",
+            "surface-container-low": "#f1f3ff",
+            "on-error": "#ffffff",
+            "error": "#ba1a1a",
+            "tertiary": "#516072",
+            "on-primary-fixed": "#002112",
+            "secondary-fixed-dim": "#2bd9f7",
+            "on-secondary-container": "#005f6e",
+            "surface-container": "#e9edff",
+            "inverse-surface": "#2a3040",
+            "on-background": "#0B1B2B",
+            "secondary": "#0B9D8F",
+            "primary-fixed-dim": "#16e298",
+            "primary-container": "#0B9D8F",
+            "outline": "#6b7b70",
+            "tertiary-container": "#c1d1e7",
+            "on-surface": "#0B1B2B",
+            "surface-tint": "#0B9D8F",
+            "surface-bright": "#f9f9ff",
+            "on-error-container": "#93000a",
+            "surface-dim": "#d3daee",
+            "secondary-fixed": "#a7eeff",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed-variant": "#39485a",
+            "surface": "#ffffff",
+            "on-primary-fixed-variant": "#005234",
+            "primary": "#0B9D8F",
+            "tertiary-fixed-dim": "#b8c8de",
+            "outline-variant": "#bacbbe",
+            "surface-container-highest": "#dce2f6",
+            "on-primary-container": "#ffffff",
+            "primary-fixed": "#4dffb2",
+            "inverse-on-surface": "#edf0ff",
+            "on-tertiary": "#ffffff",
+            "inverse-primary": "#1AD2F0",
+            "surface-container-high": "#e2e8fc",
+            "on-secondary": "#ffffff",
+            "error-container": "#ffdad6",
+            "on-tertiary-fixed": "#0d1d2d",
+            "surface-variant": "#dce2f6",
+            "background": "#ffffff",
+            "on-tertiary-container": "#4b5a6c",
+            "secondary-container": "#0B86A8",
+            "on-surface-variant": "#3b4a41",
+            "on-secondary-fixed-variant": "#004e5b",
+            "on-secondary-fixed": "#001f25",
+            "surface-container-lowest": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "margin": "1.5rem",
+            "gutter": "1.5rem",
+            "space-lg": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "headline-xl": ["Outfit", "sans-serif"],
+            "headline-md": ["Outfit", "sans-serif"],
+            "body-lg": ["DM Sans", "sans-serif"],
+            "headline-xl-mobile": ["Outfit", "sans-serif"],
+            "headline-lg": ["Outfit", "sans-serif"],
+            "headline-sm": ["Outfit", "sans-serif"],
+            "headline-lg-mobile": ["Outfit", "sans-serif"],
+            "label-md": ["DM Sans", "sans-serif"],
+            "body-sm": ["DM Sans", "sans-serif"],
+            "body-md": ["DM Sans", "sans-serif"],
+            "label-lg": ["DM Sans", "sans-serif"],
+            "label-sm": ["DM Sans", "sans-serif"]
+          },
+          "fontSize": {
+            "headline-xl": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-xl-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 28s linear infinite;
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(3deg); }
+    }
+    .animate-float {
+      animation: floatSlow 6s ease-in-out infinite;
+    }
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.65s ease-out, transform 0.65s ease-out;
+    }
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .dotted-bg {
+      background-image: radial-gradient(rgba(11, 157, 143, 0.16) 1.5px, transparent 1.5px);
+      background-size: 22px 22px;
+    }
+    .hero-dotted-grid-8x10 {
+      width: 176px;
+      height: 220px;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.55) 2px, transparent 2px);
+      background-size: 22px 22px;
+    }
+    .hero-dotted-grid-6x7 {
+      width: 132px;
+      height: 154px;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.55) 2px, transparent 2px);
+      background-size: 22px 22px;
+      -webkit-mask-image: linear-gradient(to top, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 100%);
+      mask-image: linear-gradient(to top, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 100%);
+    }
+  </style>
+</head>
+<body class="bg-white text-[#0B1B2B] font-['DM_Sans'] text-[16px] overflow-x-hidden antialiased">
+<!-- SECTION 1: HEADER AND HERO (100vh including overlaid header) -->
+<div class="relative flex flex-col h-[100vh] min-h-[680px] max-h-[1080px] overflow-hidden bg-gradient-to-br from-[#1FCB9A] to-[#14B1D6]" id="home">
+<!-- TopNavBar (Transparent over hero, turns solid white on scroll) -->
+<header class="fixed top-0 left-0 right-0 z-50 w-full bg-transparent transition-all duration-300" id="main-header">
+<div class="w-full flex items-center justify-between max-w-[1200px] mx-auto px-5 md:px-8 lg:px-[max(40px,8%)] py-3.5">
+<!-- Logo: Transparent State (White Circle + White Text) -->
+<a class="flex items-center gap-3 shrink-0 transition-all duration-300" href="#home" id="header-logo-transparent">
+<div class="w-[56px] h-[56px] rounded-full bg-white shadow-sm flex items-center justify-center shrink-0"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM2kkr9i4qOokReN4Nf2hCyVkmFxHraAnZIGJi1WqLqGBQSGyhYVtRevBYTmDh8GoYLe1dG_u1QiLkg5T8JLGaCBmveitcxyof4m184II5obLTChRwn_GPtgu_C2CgdA3mw6FRz30S0gm-8a1a_gyG9Udv2Kn2se8s8edsHy2PRiP15T2YwVcfnIXpMoWH545YtUAZyUHRNzf2VI1z4lUK4s2bb7e2cxOPwvgBINMQM-WdlB77XubJ" alt="DIVERTEK Icon" class="w-8 h-8 object-contain"></div>
+<div class="flex flex-col leading-none">
+<span class="font-['Outfit'] font-extrabold text-[22px] tracking-wide text-white">DIVERTEK</span>
+<span class="font-['DM_Sans'] font-semibold text-[10px] tracking-[0.24em] text-white/95 mt-0.5">SOLUTIONS</span>
+</div>
+</a>
+<!-- Logo: Sticky State (Original Logo https://lh3.googleusercontent.com/aida-public/AB6AXuD7sextgC3dwQ2pxom_Q75f2YMGsi_9RKmJ3bCBUEdt0NnhD3_MFt5N0l2goG__j3PAlTRAk9imuhOf7NWyGAOBzU3j4BA0tnlL1h3zU7S4E_fVyM3_fA4HUhJbaCe_u_8cEJ-vEJgDV46QOA6sTxY6uoXj-thMVNqcaphjxNH-sR1Sfk9VhBfhO4tM_8mtuRZYSeCbxGqK0430guO9WBdfHqCH5F2m9NsFifgGo6Kz4tl3uW91mkTA) -->
+<a class="hidden items-center shrink-0 transition-all duration-300" href="#home" id="header-logo-sticky">
+<img alt="DIVERTEK Solutions Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3EcZMIMoRuTlNmNfumWxeiSJQEIioNF9zp4ZCKE3lVsChdGVOZwBG61AkIo8tBEXHzyDGDHjDdtJDS824e8G7Yyk2aqSh27vtHdVoGitXt_6ts2Ya3-sDKEl3W6-38xM26HMW3B_yOdLikOAogLmsy9DuwHl2zN7aDM-1cwkx8NSIwTCH8C4HRk04iP0bmfVV2VbROX2jX7GTEWcze3rGq4id_hBb1JzC3jocbAOXem1P0ltRWYwI">
+</a>
+<nav class="hidden lg:flex items-center gap-8" id="header-nav">
+<a class="text-white font-['DM_Sans'] font-bold text-[15px] hover:text-white/80 transition-colors duration-200" href="#home">Home</a>
+<a class="text-white font-['DM_Sans'] font-bold text-[15px] hover:text-white/80 transition-colors duration-200" href="#about">About</a>
+<a class="text-white font-['DM_Sans'] font-bold text-[15px] hover:text-white/80 transition-colors duration-200" href="#programs">Program</a>
+<a class="text-white font-['DM_Sans'] font-bold text-[15px] hover:text-white/80 transition-colors duration-200" href="#contact">Contact</a>
+</nav>
+<div class="flex items-center gap-3">
+<a class="hidden lg:inline-flex items-center justify-center gap-1.5 px-6 py-2.5 rounded-full bg-white text-[#0B1B2B] font-['DM_Sans'] font-bold text-[15px] shadow-sm hover:bg-[#E8F8F6] active:scale-95 transition-all duration-200" href="https://www.divertek.ca/dashboard/" id="header-login-btn" rel="noopener noreferrer" target="_blank">
+<span>Log in</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<button aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center p-2 rounded-lg text-white hover:bg-white/10 transition-colors" id="mobile-menu-open" type="button">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Mobile & Tablet Slide-in Sidebar (White background -> Original Logo) -->
+<div class="fixed inset-0 z-50 bg-[#0B1B2B]/60 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300 lg:hidden" id="mobile-sidebar-overlay"></div>
+<aside class="fixed top-0 right-0 z-50 h-full w-80 max-w-[85vw] bg-white shadow-2xl transform translate-x-full transition-transform duration-300 ease-out flex flex-col justify-between p-6 lg:hidden" id="mobile-sidebar">
+<div>
+<div class="flex items-center justify-between pb-6">
+<img alt="DIVERTEK Solutions" class="h-9 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3EcZMIMoRuTlNmNfumWxeiSJQEIioNF9zp4ZCKE3lVsChdGVOZwBG61AkIo8tBEXHzyDGDHjDdtJDS824e8G7Yyk2aqSh27vtHdVoGitXt_6ts2Ya3-sDKEl3W6-38xM26HMW3B_yOdLikOAogLmsy9DuwHl2zN7aDM-1cwkx8NSIwTCH8C4HRk04iP0bmfVV2VbROX2jX7GTEWcze3rGq4id_hBb1JzC3jocbAOXem1P0ltRWYwI">
+<button aria-label="Close menu" class="p-2 rounded-lg text-[#0B1B2B]/70 hover:bg-[#E8F8F6]" id="mobile-menu-close" type="button">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="mobile-nav-link px-4 py-3 rounded-lg bg-[#E8F8F6] text-[#0B9D8F] font-['DM_Sans'] font-bold text-[15px]" href="#home">Home</a>
+<a class="mobile-nav-link px-4 py-3 rounded-lg text-[#0B1B2B] hover:bg-[#E8F8F6] font-['DM_Sans'] font-bold text-[15px]" href="#about">About</a>
+<a class="mobile-nav-link px-4 py-3 rounded-lg text-[#0B1B2B] hover:bg-[#E8F8F6] font-['DM_Sans'] font-bold text-[15px]" href="#programs">Program</a>
+<a class="mobile-nav-link px-4 py-3 rounded-lg text-[#0B1B2B] hover:bg-[#E8F8F6] font-['DM_Sans'] font-bold text-[15px]" href="#contact">Contact</a>
+</nav>
+</div>
+<div class="flex flex-col gap-3 pt-6">
+<a class="w-full inline-flex items-center justify-center gap-1.5 px-5 py-3 rounded-full border border-[#0B9D8F] text-[#0B9D8F] font-['DM_Sans'] font-bold text-[15px] hover:bg-[#E8F8F6] transition-colors" href="https://www.divertek.ca/dashboard/" rel="noopener noreferrer" target="_blank">
+<span>Log in</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="mobile-nav-link w-full inline-flex items-center justify-center px-5 py-3 rounded-[6px] bg-[#0B9D8F] hover:bg-[#077A78] text-white font-['DM_Sans'] font-bold text-[15px] shadow-sm transition-colors" href="#programs">
+          Enroll Today
+        </a>
+</div>
+</aside>
+<!-- Hero Content -->
+<section class="relative flex-1 flex items-center pt-16 overflow-hidden">
+<!-- Floating Decorations -->
+<!-- a) Top left corner: large faded halftone pattern made of small white oval dashes arranged in sweeping curved rows radiating outward, ~15% opacity -->
+<svg class="absolute -top-6 -left-6 w-80 h-80 opacity-15 animate-float pointer-events-none" fill="none" viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#ffffff" stroke-linecap="round" stroke-width="5">
+<path d="M 20 80 A 80 80 0 0 1 80 20" stroke-dasharray="10 14"></path>
+<path d="M 20 120 A 120 120 0 0 1 120 20" stroke-dasharray="11 15"></path>
+<path d="M 20 165 A 165 165 0 0 1 165 20" stroke-dasharray="12 16"></path>
+<path d="M 20 215 A 215 215 0 0 1 215 20" stroke-dasharray="13 18"></path>
+<path d="M 20 265 A 265 265 0 0 1 265 20" stroke-dasharray="14 20"></path>
+</g>
+</svg>
+<!-- b) Top right corner: grid of tiny white dots (8 cols x 10 rows, 22px spacing) & white dashed circular arc (~160px diameter, 3px dashed stroke) partly cut off by right edge -->
+<div class="hero-dotted-grid-8x10 absolute top-14 right-6 animate-float pointer-events-none" style="animation-delay: 0.8s;"></div>
+<div class="hidden md:block absolute top-28 -right-16 w-[160px] h-[160px] rounded-full border-[3px] border-dashed border-white/50 animate-float pointer-events-none" style="animation-delay: 1.2s;"></div>
+<!-- d) Bottom left of the person: faded dotted grid (6 cols x 7 rows, fading upward) + white zigzag icon made of three stacked wavy lines (~120px wide) -->
+<div class="hero-dotted-grid-6x7 hidden md:block absolute bottom-20 left-[44%] animate-float pointer-events-none" style="animation-delay: 1.5s;"></div>
+<svg class="hidden md:block absolute bottom-20 left-[42%] w-[120px] h-12 text-white/80 animate-float pointer-events-none" fill="none" style="animation-delay: 2s;" viewBox="0 0 120 44" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 10C14 2 24 2 34 10C44 18 54 18 64 10C74 2 84 2 94 10C104 18 110 18 116 10" stroke="currentColor" stroke-linecap="round" stroke-width="2.5"></path>
+<path d="M4 22C14 14 24 14 34 22C44 30 54 30 64 22C74 14 84 14 94 22C104 30 110 30 116 22" stroke="currentColor" stroke-linecap="round" stroke-width="2.5"></path>
+<path d="M4 34C14 26 24 26 34 34C44 42 54 42 64 34C74 26 84 26 94 34C104 42 110 42 116 34" stroke="currentColor" stroke-linecap="round" stroke-width="2.5"></path>
+</svg>
+<div class="relative z-10 max-w-[1200px] mx-auto px-5 md:px-8 lg:px-[max(40px,8%)] w-full h-full flex flex-col md:flex-row items-center justify-between gap-6 md:gap-[60px]">
+<!-- Left Copy (max 55% wide) -->
+<div class="w-full md:w-[55%] flex flex-col items-start text-left py-6 md:py-0 z-20 md:max-w-[52%] lg:max-w-[600px]">
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white text-[#0B1B2B] font-['DM_Sans'] font-semibold text-[13px] shadow-sm mb-4">
+<span class="w-2.5 h-2.5 rounded-full bg-[#FFC145]"></span>
+<span>No 1 | Leading Tech school in Canada</span>
+</div>
+<h1 class="font-['Outfit'] font-bold text-[30px] leading-[1.15] text-white mb-4 tracking-tight md:text-[34px] lg:text-[clamp(30px,2.4vw,46px)]">
+            Helping You Launch a Career in Tech, No Matter Where You Start
+          </h1>
+<p class="font-['DM_Sans'] leading-[1.6] text-white mb-7 text-[16px] max-w-[560px]">
+            Join a practical, job-ready IT program, taught in French &amp; English, with support every step of the way. No experience? No problem. We start from the basics and help you grow.
+          </p>
+<div class="flex flex-wrap items-center gap-3.5">
+<a class="inline-flex items-center gap-2 px-6 py-3.5 rounded-[6px] bg-white text-[#0B1B2B] font-['DM_Sans'] font-bold text-[15px] shadow-lg hover:bg-[#E8F8F6] hover:-translate-y-0.5 active:scale-95 transition-all duration-200" href="#programs">
+<span>Enroll Today</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-2 px-6 py-3.5 rounded-[6px] border-2 border-white text-white font-['DM_Sans'] font-bold text-[15px] hover:bg-white/10 transition-all duration-200" href="#programs">
+<span>Explore our Program</span>
+</a>
+</div>
+</div>
+<!-- Right HUGE Cutout Portrait (~45% hero width, ~90% hero height, anchored to bottom) -->
+<div class="w-full md:w-[45%] relative flex items-end justify-center self-end pointer-events-none h-[45%] md:h-[80%] lg:h-[90%]">
+<!-- c) TWO concentric circles like ripples in water centered on head & shoulders -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[380px] h-[380px] sm:w-[480px] sm:h-[480px] lg:w-[72vh] lg:h-[72vh] rounded-full bg-white/[0.10] flex items-center justify-center">
+<div class="w-[75%] h-[75%] rounded-full bg-white/[0.12]"></div>
+</div>
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEKeVSVuSFjpK6bU0fZ7m_VecngSCkREvAGqJNcLGe6hO_0ya_HHDH8ybgs7ZnIjaQuYPeze-iX3BEyyd28rCt8dlvN2jfXKg-7wmJn7bOoBMG3N3qY4zmbSxGmvEpnek8ShJ6NVgHEHudRbDJ6Q8x625d6y-Rqj1vcIaE1VsImn8LUbr-DHASl8UeHmj_9YC-sH_jehd0oK45wns4oBGFALFpbcxlGKq903EUzvPs7FXzyoA0TDSf" alt="DIVERTEK IT Professional" class="relative z-10 h-full w-auto max-w-none object-contain object-bottom">
+</div>
+</div>
+<!-- e) Very bottom edge of the hero: pale mint (#E8F8F6) curved wave flowing into the next section -->
+<div class="absolute bottom-0 left-0 right-0 z-20 pointer-events-none leading-none">
+<svg class="w-full h-12 md:h-20" fill="none" preserveAspectRatio="none" viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 32C240 80 480 80 720 48C960 16 1200 16 1440 56V80H0V32Z" fill="#E8F8F6"></path>
+</svg>
+</div>
+</section>
+</div>
+<!-- SECTION 2: WHY CHOOSE DIVERTEK (white) -->
+<section class="relative py-[56px] md:py-[80px] lg:py-[96px] bg-white overflow-hidden" id="about">
+<div class="dotted-bg hidden md:block absolute top-12 right-12 w-36 h-36 opacity-70 pointer-events-none"></div>
+<div class="hidden md:block absolute top-16 right-28 w-4 h-4 rounded-full bg-[#FFC145] pointer-events-none"></div>
+<div class="relative z-10 max-w-[1200px] mx-auto px-5 md:px-8 lg:px-[max(40px,8%)]">
+<div class="text-center max-w-[760px] mx-auto mb-14 reveal-on-scroll is-visible">
+<span class="font-['DM_Sans'] font-semibold text-[13px] text-[#6b7b70] uppercase tracking-widest block mb-2">WHY DIVERTEK</span>
+<h2 class="font-['Outfit'] font-bold text-[28px] md:text-[32px] lg:text-[40px] leading-[1.2] text-[#0B1B2B] mb-2">
+          Why choose DIVERTEK
+        </h2>
+<svg class="w-24 h-2.5 mx-auto mb-4 text-[#0B9D8F]" fill="none" viewBox="0 0 100 12" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 9C32 2 68 2 98 9" stroke="currentColor" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+<p class="font-['DM_Sans'] text-[15px] lg:text-[16px] leading-[1.6] text-gray-700 max-w-[760px] mx-auto">
+          In just 8-12 weeks, DIVERTEK helps you gain the certifications, projects, and career coaching you need to graduate job-ready and confident in Tech.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-7 mb-12">
+<div class="reveal-on-scroll bg-white rounded-[16px] p-8 shadow-[0_15px_40px_rgba(11,27,43,0.06)] border border-[#E8F8F6] hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 is-visible">
+<div class="w-14 h-14 rounded-xl bg-[#E8F8F6] text-[#0B9D8F] flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl">school</span>
+</div>
+<h3 class="font-['Outfit'] font-bold text-[20px] leading-[1.3] text-[#0B1B2B] mb-3">Be Career-Ready in 12 Weeks</h3>
+<p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700">
+            Graduate in just 12 weeks with hands-on IT training. Gain the exact skills employers need, including Microsoft 365, CompTIA, and network administration.
+          </p>
+</div>
+<div class="reveal-on-scroll bg-white rounded-[16px] p-8 shadow-[0_15px_40px_rgba(11,27,43,0.06)] border border-[#FDE8EF] hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 is-visible">
+<div class="w-14 h-14 rounded-xl bg-[#FDE8EF] text-[#E83E8C] flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl">forum</span>
+</div>
+<h3 class="font-['Outfit'] font-bold text-[20px] leading-[1.3] text-[#0B1B2B] mb-3">Bilingual Learning Support</h3>
+<p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700">
+            Choose to study in French or English with bilingual mentors who understand your background and guide you step-by-step.
+          </p>
+</div>
+<div class="reveal-on-scroll bg-white rounded-[16px] p-8 shadow-[0_15px_40px_rgba(11,27,43,0.06)] border border-[#EFE8FD] hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 is-visible">
+<div class="w-14 h-14 rounded-xl bg-[#EFE8FD] text-[#7B42F6] flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl">work</span>
+</div>
+<h3 class="font-['Outfit'] font-bold text-[20px] leading-[1.3] text-[#0B1B2B] mb-3">Land Your First IT Role with Confidence</h3>
+<p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700">
+            Work 1-on-1 with IT professionals to build a real portfolio, practice mock interviews, and get job-ready for roles like IT Support Specialist or System Admin.
+          </p>
+</div>
+</div>
+<div class="text-center reveal-on-scroll is-visible">
+<a class="inline-flex items-center gap-2 px-7 py-3.5 rounded-lg bg-[#0B9D8F] hover:bg-[#077A78] text-white font-['DM_Sans'] font-bold text-[15px] shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200" href="#programs">
+<span>Start Your Program</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- SECTION 3: OUR PROGRAMS (pale tint #E8F8F6) -->
+<section class="relative pt-[56px] md:pt-[80px] lg:pt-[96px] pb-8 bg-[#E8F8F6] overflow-hidden" id="programs">
+<div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-[#0B9D8F]/10 blur-3xl pointer-events-none"></div>
+<div class="absolute bottom-24 left-0 w-72 h-72 rounded-full bg-[#FFC145]/15 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 max-w-[1200px] mx-auto px-5 md:px-8 lg:px-[max(40px,8%)]">
+<!-- Label & Heading on left, View All Programs button on right, paragraph below at full container width -->
+<div class="mb-12 reveal-on-scroll is-visible">
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-4">
+<div>
+<div class="inline-flex items-center gap-2 text-[#0B9D8F] font-['DM_Sans'] font-semibold text-[13px] uppercase tracking-widest mb-2">
+<span class="material-symbols-outlined text-lg">menu_book</span>
+<span>PROGRAMS</span>
+</div>
+<h2 class="font-['Outfit'] font-bold text-[28px] md:text-[32px] lg:text-[40px] leading-[1.2] text-[#0B1B2B] mb-2">
+              Our Programs
+            </h2>
+<svg class="w-24 h-2.5 text-[#0B9D8F]" fill="none" viewBox="0 0 100 12" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 9C32 2 68 2 98 9" stroke="currentColor" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+</div>
+<a class="shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-[#0B9D8F] hover:bg-[#077A78] text-white font-['DM_Sans'] font-bold text-[15px] shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 self-start sm:self-end" href="#programs">
+<span>View All Programs</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+</div>
+<p class="font-['DM_Sans'] text-[15px] lg:text-[16px] leading-[1.6] text-gray-700 max-w-[1100px]">
+          Launch your IT career in weeks, not years. Our accelerated programs run 8-12 weeks, blending hands-on labs with real-world projects so you graduate with confidence, not just theory. Every track prepares you for industry-recognized certifications like CompTIA, Cisco, and Microsoft 365.
+        </p>
+</div>
+<!-- Slider Wrapper -->
+<div class="relative" id="programs-slider-container">
+<div class="overflow-hidden">
+<div class="flex transition-transform duration-500 ease-out" id="programs-track" style="transform: translateX(-125%);">
+<!-- Cards injected by JS -->
+<div class="w-1/2 lg:w-1/4 shrink-0 px-2.5">
+        <div class="bg-white rounded-xl overflow-hidden shadow-md shadow-[#0B1B2B]/5 hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 h-full flex flex-col">
+          <div class="relative aspect-video bg-[#0B1B2B] overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAK0l9xfOUeau-G3ILBZug4xJ5tKYNb9E5zPx2e-N_6eqLRmxIm-9--KcR8AzBqhrnZWucJm8UYYxOL1pKx8mXLYNmDZVLriBRI0PJNABMZ30FgkkxYP6-D2Gn2BJjOKuSNFjz4Ibbxhm5TdhLgsJXqXR_6_LHKSb54EPwtOm2YG-ySwjKcFi7bkx4WRTW9Lf7EF8FMbjQqsw8Lor0gThDIE6CRJ5q1nfhtEPhJGbnq" alt="Cisco Certified Support Technician" class="w-full h-full object-cover">
+            <span class="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error text-on-error font-['DM_Sans'] font-semibold text-[12px]">
+              <span class="material-symbols-outlined text-xs">schedule</span>
+              <span>8-12 weeks</span>
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-['Outfit'] font-bold text-[20px] leading-[1.3] text-[#0B1B2B] mb-2 line-clamp-2">Cisco Certified Support Technician</h3>
+              <p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700 mb-4 line-clamp-2">Kickstart your IT career with a Cisco-recognized certification.</p>
+            </div>
+            <div>
+              <div class="border-t border-dashed border-outline-variant/60 pt-3 mb-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[#0B1B2B]/75 font-['DM_Sans'] font-semibold text-[12px]">
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">science</span>Hands-on labs</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">event_available</span>Flexible schedule</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">verified</span>Certification prep</span>
+              </div>
+              <a href="#contact" class="inline-flex items-center gap-1 font-['DM_Sans'] font-bold text-[15px] text-[#0B9D8F] hover:text-[#077A78] transition-colors">
+                <span>Learn More →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div><div class="w-1/2 lg:w-1/4 shrink-0 px-2.5">
+        <div class="bg-white rounded-xl overflow-hidden shadow-md shadow-[#0B1B2B]/5 hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 h-full flex flex-col">
+          <div class="relative aspect-video bg-[#0B1B2B] overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-4opb0lhVI_F_R3nzGJ_DuT-DOHmOFOKQ2oG1lkI9b5MFZqwZ7NNHxG_4CTMeBEWDxRTIIThz7vaSiR4OvnTLoYBvjjKFawZoRtKUKanKXqAFP-0znONis9c7V3vIGt7yNK5wUdNofi_E3p74l8FG2pgUxGWKZ4XE-gljVr3T3HDPrKdnN4KIustPobZNJ9BTcJz3f1r45msqCNzZEbN6TvvgItNSw3fBB_eTQSc" alt="Networking Basics" class="w-full h-full object-cover">
+            <span class="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error text-on-error font-['DM_Sans'] font-semibold text-[12px]">
+              <span class="material-symbols-outlined text-xs">schedule</span>
+              <span>8-12 weeks</span>
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-['Outfit'] font-bold text-[20px] leading-[1.3] text-[#0B1B2B] mb-2 line-clamp-2">Networking Basics</h3>
+              <p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700 mb-4 line-clamp-2">Learn the core concepts of networks, devices, and protocols.</p>
+            </div>
+            <div>
+              <div class="border-t border-dashed border-outline-variant/60 pt-3 mb-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[#0B1B2B]/75 font-['DM_Sans'] font-semibold text-[12px]">
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">science</span>Hands-on labs</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">event_available</span>Flexible schedule</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">verified</span>Certification prep</span>
+              </div>
+              <a href="#contact" class="inline-flex items-center gap-1 font-['DM_Sans'] font-bold text-[15px] text-[#0B9D8F] hover:text-[#077A78] transition-colors">
+                <span>Learn More →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div><div class="w-1/2 lg:w-1/4 shrink-0 px-2.5">
+        <div class="bg-white rounded-xl overflow-hidden shadow-md shadow-[#0B1B2B]/5 hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 h-full flex flex-col">
+          <div class="relative aspect-video bg-[#0B1B2B] overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiQee7CJhC1foCQJydweyIG21XaTjf5d96muE2eJ3hX2YywWiDM47Ai_-AcFhwz1djuxCYFgUFI8fq-ii89ZquRI_Zu8lk3DLNcp3H0LfSGVKKMLf_cJz33PxXZFNEJzKSTSVbsmzCzCilLPTKHyqt6HEwIqRANgPtIgtae1FrZvjaWk1C5bE6NQ4c5K_tGVqrLAN5J5dazsclxoXzOmzlKgiHT_TzzZc9eF_BXAQ" alt="Network Devices &amp; Config" class="w-full h-full object-cover">
+            <span class="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error text-on-error font-['DM_Sans'] font-semibold text-[12px]">
+              <span class="material-symbols-outlined text-xs">schedule</span>
+              <span>8-12 weeks</span>
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-['Outfit'] font-bold text-[20px] leading-[1.3] text-[#0B1B2B] mb-2 line-clamp-2">Network Devices &amp; Config</h3>
+              <p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700 mb-4 line-clamp-2">Hands-on training to set up and manage network devices.</p>
+            </div>
+            <div>
+              <div class="border-t border-dashed border-outline-variant/60 pt-3 mb-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[#0B1B2B]/75 font-['DM_Sans'] font-semibold text-[12px]">
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">science</span>Hands-on labs</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">event_available</span>Flexible schedule</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">verified</span>Certification prep</span>
+              </div>
+              <a href="#contact" class="inline-flex items-center gap-1 font-['DM_Sans'] font-bold text-[15px] text-[#0B9D8F] hover:text-[#077A78] transition-colors">
+                <span>Learn More →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div><div class="w-1/2 lg:w-1/4 shrink-0 px-2.5">
+        <div class="bg-white rounded-xl overflow-hidden shadow-md shadow-[#0B1B2B]/5 hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 h-full flex flex-col">
+          <div class="relative aspect-video bg-[#0B1B2B] overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBv_XTgfJbp3ziZMjI0_C757pAukBY9TOwRj_OyZ59S4pBC28g5YjovwtvW0DNfIKIqEQmOMQW_RdADMi__A-RQ85CN_yd5xyaaOy7ET9SY2QSwjVRGutPiy4FNfxkJp_kOwCIT8th-Qwq7iIrhZJuJdPtdhovjK6oPpIgOiLh5ZYah38z8plABzucBGsVAH6yZ6s8eMdqIyv4-65EaooO9ZZDBBohBXGPa9_FH0bA" alt="Network Addressing" class="w-full h-full object-cover">
+            <span class="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error text-on-error font-['DM_Sans'] font-semibold text-[12px]">
+              <span class="material-symbols-outlined text-xs">schedule</span>
+              <span>8-12 weeks</span>
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-['Outfit'] font-bold text-[20px] leading-[1.3] text-[#0B1B2B] mb-2 line-clamp-2">Network Addressing</h3>
+              <p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700 mb-4 line-clamp-2">Understand IP addressing and how it powers connectivity.</p>
+            </div>
+            <div>
+              <div class="border-t border-dashed border-outline-variant/60 pt-3 mb-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[#0B1B2B]/75 font-['DM_Sans'] font-semibold text-[12px]">
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">science</span>Hands-on labs</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">event_available</span>Flexible schedule</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">verified</span>Certification prep</span>
+              </div>
+              <a href="#contact" class="inline-flex items-center gap-1 font-['DM_Sans'] font-bold text-[15px] text-[#0B9D8F] hover:text-[#077A78] transition-colors">
+                <span>Learn More →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div><div class="w-1/2 lg:w-1/4 shrink-0 px-2.5">
+        <div class="bg-white rounded-xl overflow-hidden shadow-md shadow-[#0B1B2B]/5 hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 h-full flex flex-col">
+          <div class="relative aspect-video bg-[#0B1B2B] overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBesA0N9pa_BGjeoGe8gYRbS1RoxugLZSUaKhe5S0aDYWJFLabjC6xzsFuRFJvk48vtKZpMAw3GkahimDtvf3yFOOuqpPSmPxwhBlHiScqE3Q1DliGbVpmBOh7d4XlFQSW-Q76mbt0g7XLR-HltLoG2vlab3h1SgFvczipATK1RSPKROrtTWwdoGo25cNpHGDxnQnzAkBz7HF7aMcv0gSAKIPutag8aWKCKpjwes64" alt="Network Support &amp; Security" class="w-full h-full object-cover">
+            <span class="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error text-on-error font-['DM_Sans'] font-semibold text-[12px]">
+              <span class="material-symbols-outlined text-xs">schedule</span>
+              <span>8-12 weeks</span>
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-['Outfit'] font-bold text-[20px] leading-[1.3] text-[#0B1B2B] mb-2 line-clamp-2">Network Support &amp; Security</h3>
+              <p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700 mb-4 line-clamp-2">Build skills to support and secure modern networks.</p>
+            </div>
+            <div>
+              <div class="border-t border-dashed border-outline-variant/60 pt-3 mb-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[#0B1B2B]/75 font-['DM_Sans'] font-semibold text-[12px]">
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">science</span>Hands-on labs</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">event_available</span>Flexible schedule</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">verified</span>Certification prep</span>
+              </div>
+              <a href="#contact" class="inline-flex items-center gap-1 font-['DM_Sans'] font-bold text-[15px] text-[#0B9D8F] hover:text-[#077A78] transition-colors">
+                <span>Learn More →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div><div class="w-1/2 lg:w-1/4 shrink-0 px-2.5">
+        <div class="bg-white rounded-xl overflow-hidden shadow-md shadow-[#0B1B2B]/5 hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 h-full flex flex-col">
+          <div class="relative aspect-video bg-[#0B1B2B] overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJa-IBW8uoLzttJCvGZ9aZP19klRtr3fbuHXT27PgtbrGOSB9NL6oF15x_czGgUlzQWE7wRfJao4Feid5wRbWkuyOC_-zI2HqbdEIj6kTfcx9qVEOyPVCd1wILBlOJUbxDwjl9CIglRgvohQCptoZeIB3d95_w33p0C-ZAoI2iqc9Rqe9rkA6phVJkFSNiPV9Ozx3-BYZlMtlXNxnFet7BnHamMfte10PZ_XaSp6w" alt="Introduction to Cybersecurity" class="w-full h-full object-cover">
+            <span class="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error text-on-error font-['DM_Sans'] font-semibold text-[12px]">
+              <span class="material-symbols-outlined text-xs">schedule</span>
+              <span>8-12 weeks</span>
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-['Outfit'] font-bold text-[20px] leading-[1.3] text-[#0B1B2B] mb-2 line-clamp-2">Introduction to Cybersecurity</h3>
+              <p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700 mb-4 line-clamp-2">Get started with the fundamentals of cybersecurity.</p>
+            </div>
+            <div>
+              <div class="border-t border-dashed border-outline-variant/60 pt-3 mb-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[#0B1B2B]/75 font-['DM_Sans'] font-semibold text-[12px]">
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">science</span>Hands-on labs</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">event_available</span>Flexible schedule</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">verified</span>Certification prep</span>
+              </div>
+              <a href="#contact" class="inline-flex items-center gap-1 font-['DM_Sans'] font-bold text-[15px] text-[#0B9D8F] hover:text-[#077A78] transition-colors">
+                <span>Learn More →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div><div class="w-1/2 lg:w-1/4 shrink-0 px-2.5">
+        <div class="bg-white rounded-xl overflow-hidden shadow-md shadow-[#0B1B2B]/5 hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 h-full flex flex-col">
+          <div class="relative aspect-video bg-[#0B1B2B] overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA40SsmGZznTR1OOcnpOo_xYI5KhqkQCF0caPvj9v0V6xMOmewCRo8pf3vB7bJbRPO1WcwHqB6Hv7L3T2dTe6LuS9DjesbNUaaL_3oCurTwfLLEs0K8H0nIyjHwhXjLZTCjlOSPLCMStCl1BUKybf7s5mI4J20fUSASNXRqZoOq1piVCu7E9gd7bC4TbTVoCkKUHaeo49DoXhDMhPotK2KKct4JVfNSqgETLnyVukY" alt="Endpoint Security" class="w-full h-full object-cover">
+            <span class="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error text-on-error font-['DM_Sans'] font-semibold text-[12px]">
+              <span class="material-symbols-outlined text-xs">schedule</span>
+              <span>8-12 weeks</span>
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-['Outfit'] font-bold text-[20px] leading-[1.3] text-[#0B1B2B] mb-2 line-clamp-2">Endpoint Security</h3>
+              <p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700 mb-4 line-clamp-2">Protect devices and ensure data confidentiality.</p>
+            </div>
+            <div>
+              <div class="border-t border-dashed border-outline-variant/60 pt-3 mb-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[#0B1B2B]/75 font-['DM_Sans'] font-semibold text-[12px]">
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">science</span>Hands-on labs</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">event_available</span>Flexible schedule</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">verified</span>Certification prep</span>
+              </div>
+              <a href="#contact" class="inline-flex items-center gap-1 font-['DM_Sans'] font-bold text-[15px] text-[#0B9D8F] hover:text-[#077A78] transition-colors">
+                <span>Learn More →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div><div class="w-1/2 lg:w-1/4 shrink-0 px-2.5">
+        <div class="bg-white rounded-xl overflow-hidden shadow-md shadow-[#0B1B2B]/5 hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 h-full flex flex-col">
+          <div class="relative aspect-video bg-[#0B1B2B] overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlBDYvz2-X1hHdmRKpaKcP4aOd4zd3jvciaiVTbJ2JA9a0k0xB05dhFUy6eEyLdNw3GDXMSeQts3PueZBEI6J_kBxt9fS-y2MCF5p6zr_HCwbxrFBJ2cYaVlI-6hC43yx-sAK1y-u591hm-HYhrjzDfrWEmSjp-VZDtVWMJJQA-y0iOjl4nUP8lcr7X8_8GW0Be-IZucThX6X2jf_uiyb5oEuUSlCz46K-vZr7C1A" alt="Network Defense" class="w-full h-full object-cover">
+            <span class="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error text-on-error font-['DM_Sans'] font-semibold text-[12px]">
+              <span class="material-symbols-outlined text-xs">schedule</span>
+              <span>8-12 weeks</span>
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-['Outfit'] font-bold text-[20px] leading-[1.3] text-[#0B1B2B] mb-2 line-clamp-2">Network Defense</h3>
+              <p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700 mb-4 line-clamp-2">Defend networks and monitor against cyber threats.</p>
+            </div>
+            <div>
+              <div class="border-t border-dashed border-outline-variant/60 pt-3 mb-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[#0B1B2B]/75 font-['DM_Sans'] font-semibold text-[12px]">
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">science</span>Hands-on labs</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">event_available</span>Flexible schedule</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">verified</span>Certification prep</span>
+              </div>
+              <a href="#contact" class="inline-flex items-center gap-1 font-['DM_Sans'] font-bold text-[15px] text-[#0B9D8F] hover:text-[#077A78] transition-colors">
+                <span>Learn More →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div><div class="w-1/2 lg:w-1/4 shrink-0 px-2.5">
+        <div class="bg-white rounded-xl overflow-hidden shadow-md shadow-[#0B1B2B]/5 hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 h-full flex flex-col">
+          <div class="relative aspect-video bg-[#0B1B2B] overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYU7XmZxxlr0Shwz3PNxVqr9Uttk-RknMipwVbxJQMP5kz8SQUjrv6Ho2Hr4UTSGzK3fB0EkVdCYmSFcSDSKTPVnyF5V0jW7nQLYtp6nideTRkAubpt9UJYJLz0SXRLh4vg035__r8kYHecixLu_Udz7w3Bewoxh5FzxN9iCIAPfZ5HVW4A9oBC8OdduhqR875QF6bTMizg8MUAXG3AQr-8YBaNSjp2wLiYwTvnCY" alt="Cyber Threat Management" class="w-full h-full object-cover">
+            <span class="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error text-on-error font-['DM_Sans'] font-semibold text-[12px]">
+              <span class="material-symbols-outlined text-xs">schedule</span>
+              <span>8-12 weeks</span>
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-['Outfit'] font-bold text-[20px] leading-[1.3] text-[#0B1B2B] mb-2 line-clamp-2">Cyber Threat Management</h3>
+              <p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700 mb-4 line-clamp-2">Manage risks and respond to cyber threats effectively.</p>
+            </div>
+            <div>
+              <div class="border-t border-dashed border-outline-variant/60 pt-3 mb-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[#0B1B2B]/75 font-['DM_Sans'] font-semibold text-[12px]">
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">science</span>Hands-on labs</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">event_available</span>Flexible schedule</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">verified</span>Certification prep</span>
+              </div>
+              <a href="#contact" class="inline-flex items-center gap-1 font-['DM_Sans'] font-bold text-[15px] text-[#0B9D8F] hover:text-[#077A78] transition-colors">
+                <span>Learn More →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div><div class="w-1/2 lg:w-1/4 shrink-0 px-2.5">
+        <div class="bg-white rounded-xl overflow-hidden shadow-md shadow-[#0B1B2B]/5 hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 h-full flex flex-col">
+          <div class="relative aspect-video bg-[#0B1B2B] overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCdZSBCspXh5FNNzjlE8hoK_k3mcum53vS_wlnKquWCVqvDgO9E1WDPgLcZ6WAzNHWaQ_wFTT9gBwugeHevIX9bJVFe0AMJ5AgRpoWefznJCLof-N8SfJRFL4WcS8xj0Ryd1H4CJ0cIMc5hKxI1pdtaGx03l6VxNRcKhprFtD_HdbaEMdsC47MUKRF3TJYK5UxnHkgmfoxtT1RtNCcKXj2WAmE8PK91CVQv48lSWC-f" alt="Red Team - Ethical Hacking &amp; Pen Testing" class="w-full h-full object-cover">
+            <span class="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error text-on-error font-['DM_Sans'] font-semibold text-[12px]">
+              <span class="material-symbols-outlined text-xs">schedule</span>
+              <span>8-12 weeks</span>
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-['Outfit'] font-bold text-[20px] leading-[1.3] text-[#0B1B2B] mb-2 line-clamp-2">Red Team - Ethical Hacking &amp; Pen Testing</h3>
+              <p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700 mb-4 line-clamp-2">Gain hands-on skills in ethical hacking and vulnerability testing.</p>
+            </div>
+            <div>
+              <div class="border-t border-dashed border-outline-variant/60 pt-3 mb-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[#0B1B2B]/75 font-['DM_Sans'] font-semibold text-[12px]">
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">science</span>Hands-on labs</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">event_available</span>Flexible schedule</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">verified</span>Certification prep</span>
+              </div>
+              <a href="#contact" class="inline-flex items-center gap-1 font-['DM_Sans'] font-bold text-[15px] text-[#0B9D8F] hover:text-[#077A78] transition-colors">
+                <span>Learn More →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div></div>
+</div>
+<!-- Controls -->
+<div class="flex items-center justify-between mt-8">
+<div class="flex items-center gap-2" id="programs-dots"><button type="button" aria-label="Slide 1" class="h-2 rounded-full transition-all w-2 bg-[#0B9D8F]/30"></button><button type="button" aria-label="Slide 2" class="h-2 rounded-full transition-all w-2 bg-[#0B9D8F]/30"></button><button type="button" aria-label="Slide 3" class="h-2 rounded-full transition-all w-2 bg-[#0B9D8F]/30"></button><button type="button" aria-label="Slide 4" class="h-2 rounded-full transition-all w-2 bg-[#0B9D8F]/30"></button><button type="button" aria-label="Slide 5" class="h-2 rounded-full transition-all w-2 bg-[#0B9D8F]/30"></button><button type="button" aria-label="Slide 6" class="h-2 rounded-full transition-all w-6 bg-[#0B9D8F]"></button><button type="button" aria-label="Slide 7" class="h-2 rounded-full transition-all w-2 bg-[#0B9D8F]/30"></button></div>
+<div class="flex items-center gap-3">
+<button aria-label="Previous programs" class="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center text-[#0B1B2B] hover:bg-[#0B9D8F] hover:text-white transition-colors" id="programs-prev" type="button">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button aria-label="Next programs" class="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center text-[#0B1B2B] hover:bg-[#0B9D8F] hover:text-white transition-colors" id="programs-next" type="button">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- KEYWORDS RIBBON (teal) -->
+<div class="relative py-16 mt-16 overflow-hidden">
+<div class="-rotate-2 scale-105 bg-[#0B9D8F] py-4 shadow-md overflow-hidden">
+<div class="animate-marquee items-center gap-8 text-white font-['Outfit'] text-[20px] font-bold">
+<span class="flex items-center gap-8">
+<span>Hardware</span><span class="material-symbols-outlined text-lg text-[#FFC145]">auto_awesome</span>
+<span>Software</span><span class="material-symbols-outlined text-lg text-[#FFC145]">auto_awesome</span>
+<span>Virtualization</span><span class="material-symbols-outlined text-lg text-[#FFC145]">auto_awesome</span>
+<span>Cybersecurity</span><span class="material-symbols-outlined text-lg text-[#FFC145]">auto_awesome</span>
+<span>Networking</span><span class="material-symbols-outlined text-lg text-[#FFC145]">auto_awesome</span>
+<span>Programming</span><span class="material-symbols-outlined text-lg text-[#FFC145]">auto_awesome</span>
+</span>
+<span aria-hidden="true" class="flex items-center gap-8">
+<span>Hardware</span><span class="material-symbols-outlined text-lg text-[#FFC145]">auto_awesome</span>
+<span>Software</span><span class="material-symbols-outlined text-lg text-[#FFC145]">auto_awesome</span>
+<span>Virtualization</span><span class="material-symbols-outlined text-lg text-[#FFC145]">auto_awesome</span>
+<span>Cybersecurity</span><span class="material-symbols-outlined text-lg text-[#FFC145]">auto_awesome</span>
+<span>Networking</span><span class="material-symbols-outlined text-lg text-[#FFC145]">auto_awesome</span>
+<span>Programming</span><span class="material-symbols-outlined text-lg text-[#FFC145]">auto_awesome</span>
+</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: OUR PARTNERS (White Background) -->
+<section class="relative py-[56px] md:py-[80px] lg:py-[96px] bg-white overflow-hidden">
+<div class="relative z-10 max-w-[1200px] mx-auto px-5 md:px-8 lg:px-[max(40px,8%)] grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+<div class="md:col-span-6 reveal-on-scroll is-visible">
+<span class="font-['DM_Sans'] font-semibold text-[13px] text-[#0B9D8F] uppercase tracking-widest block mb-2">PARTNERS</span>
+<h2 class="font-['Outfit'] font-bold text-[28px] md:text-[32px] lg:text-[40px] leading-[1.2] text-[#0B1B2B] mb-2">
+          Our Partners
+        </h2>
+<svg class="w-24 h-2.5 mb-5 text-[#0B9D8F]" fill="none" viewBox="0 0 100 12" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 9C32 2 68 2 98 9" stroke="currentColor" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+<p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700 mb-4">
+          At DIVERTEK, your training is backed by partnerships with Cisco, CompTIA, Fortinet, Dell, and Avaya. the same companies shaping the future of IT.
+        </p>
+<p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700">
+          This means you don't just learn theory: you gain hands-on experience, industry-recognized certifications, and career skills employers trust worldwide.
+        </p>
+</div>
+<div class="md:col-span-6 grid grid-cols-2 lg:grid-cols-6 gap-4 reveal-on-scroll is-visible">
+<!-- Row 1: 3 cards on desktop -->
+<div class="lg:col-span-2 bg-white border border-gray-200 rounded-[16px] p-6 shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex items-center justify-center text-center min-h-[104px]">
+<span class="font-['Outfit'] font-extrabold text-[18px] tracking-wider text-[#EE3124] uppercase">FORTINET</span>
+</div>
+<div class="lg:col-span-2 bg-white border border-gray-200 rounded-[16px] p-6 shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex items-center justify-center text-center min-h-[104px]">
+<span class="font-['Outfit'] font-extrabold text-[20px] tracking-tight text-[#C8102E]">CompTIA</span>
+</div>
+<div class="lg:col-span-2 bg-white border border-gray-200 rounded-[16px] p-6 shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex items-center justify-center text-center min-h-[104px]">
+<span class="font-['Outfit'] font-bold text-[15px] leading-tight text-[#049FD9]">Cisco Networking Academy</span>
+</div>
+<!-- Row 2: 2 cards on desktop, last card centered on mobile -->
+<div class="lg:col-span-3 bg-white border border-gray-200 rounded-[16px] p-6 shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex items-center justify-center text-center min-h-[104px]">
+<span class="font-['Outfit'] font-extrabold text-[17px] tracking-wide text-[#007DB8]">DELL Technologies</span>
+</div>
+<div class="col-span-2 lg:col-span-3 max-w-[50%] mx-auto w-full lg:max-w-none bg-white border border-gray-200 rounded-[16px] p-6 shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex items-center justify-center text-center min-h-[104px]">
+<span class="font-['Outfit'] font-extrabold text-[20px] tracking-widest text-[#DA291C] uppercase">AVAYA</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: VOICES OF OUR GRADUATES (Deep Navy #0B1B2B Background + Auto-playing Infinite Slider) -->
+<section class="relative py-[56px] md:py-[80px] lg:py-[96px] bg-[#0B1B2B] overflow-hidden">
+<!-- Soft teal circles -->
+<div class="absolute top-10 left-8 w-80 h-80 rounded-full bg-[#0B9D8F]/15 blur-3xl pointer-events-none"></div>
+<div class="absolute bottom-10 right-8 w-96 h-96 rounded-full bg-[#1AD2F0]/10 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 max-w-[1200px] mx-auto px-5 md:px-8 lg:px-[max(40px,8%)]">
+<div class="text-center max-w-[760px] mx-auto mb-12 reveal-on-scroll is-visible">
+<span class="font-['DM_Sans'] font-semibold text-[13px] text-[#1AD2F0] uppercase tracking-widest block mb-2">GRADUATES</span>
+<h2 class="font-['Outfit'] font-bold text-[28px] md:text-[32px] lg:text-[40px] leading-[1.2] text-white mb-2">
+          Voices of Our Graduates
+        </h2>
+<svg class="w-24 h-2.5 mx-auto mb-4 text-[#0B9D8F]" fill="none" viewBox="0 0 100 12" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 9C32 2 68 2 98 9" stroke="currentColor" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+<p class="font-['DM_Sans'] text-[15px] lg:text-[16px] leading-[1.6] text-gray-300 max-w-[760px] mx-auto">
+          See how DIVERTEK graduates transformed their skills into thriving tech careers. From first step to first job, these are their journeys.
+        </p>
+</div>
+<!-- Infinite Loop Graduate Slider -->
+<div class="relative reveal-on-scroll is-visible" id="graduates-slider-container">
+<div class="overflow-hidden py-4">
+<div class="flex items-center transition-transform duration-500 ease-out" id="graduates-track" style="transition: transform 500ms ease-out; transform: translateX(-966.667%);">
+<!-- Slides injected by JS -->
+<div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_la4QNHIxw814PqRnW5QPsMTF6SmRU9e4K0CM6sk36RHfF3BVYODvCkniNpyivc73FoK1TQz3JxiKQRA3kn-WoetgKWl788f6_cT0bo9J_cq3ONBh_YvI_PHRE9EmhGJJJAxXZj0UXxVXZWwrWxu6-GQ4P1YwXi43_YlE96LsyjR1lHvHU06E1dn-ACrstOHrYk4nYiLA14CTTXbLmG9jNmILZvrQRTwUGQMilqY" alt="DIVERTEK IT graduate 1" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQDdg8EPjY1fUXIgbJcZY57mecskr6CsM4SgvBaTUgoOXtY4Hu8lyzTTwBSRJkVQhRsoHOwxf2zTzKijtnsvxOyRKPRVe-nNRRtMePxkuv-Bs-iZ_JKS8PgChYOXndeOYIxpM0Q2C-2c9raS7eWnrfj3wmoSr80cCjNSn0hrP1WWIKUzX3h9cc6ChUtCNpc9Pq-M4FKaNTvnLzA7SAQ6-shBg0HhoIqJ7AaEcPiEg" alt="DIVERTEK IT graduate 2" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEAY_65QaKhWwlJB0WLeURfZR06KbLNX9yHYuN9GyKZ62HGP9d-pZTVbTgdB3kayWBvSNgw6xNvKHF9lxDKmI7NtLDvy_Rqm8jyBPzH0_K04KHeYkn3dCXg_pXnVWHwKYYjRcW__je4PkVvZaB_2lmp4y-ipS3T5S7Z5xnkdN1OfhOAtx_ulf0fhGJYIFf-u66cZS2tkSapMGgyiE4mwq0nS5Zb6veuI9iTEflIcI" alt="DIVERTEK IT graduate 3" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpvsz-6DGWsLuHK0BU_f_LEyZi_bWpeV_RAzRIwf9fY0c7xu9O6VeKLupUwNWXlXBb9y4mTc-erI1QicedJnbnetTQoE_JvkCdnVmeLATq0qu5VSsaSGQYnQZRB7Tx6ShC7gt1LSjLpMHLMUmqOUGgNXBf17Th39L46YWobzChd6Z4xmLzVVwH1Mr7aUvViLfP3_o2a7it-Xwz2ghzPmIi3ASE5OlU8FaN2G1h6D0" alt="DIVERTEK IT graduate 4" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBje_gn5Kk_6TsXZe50FQ2DU7xhvzNNSsLpW2x3jQQdryvGtcSsS1qwFp0GopHbjBHfVjkGDn6jwwW5xn4kNQQKC7rdVN6EFECYcuvhQLT9FdrydW3or9V6M8-3wy4AHKIcNMnVrlijX1UlqZBkXtK9rQYBtJLRJkmHucCnRbL3PcZGTuxp4UPqFPbxbI2o8UC5AgqczrDmfwy8_PQ_NsIpwpICpvjAUd2w-aH-kjw" alt="DIVERTEK IT graduate 5" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwdfshPtW0_72dJ9jst4xsEHHafC8668KqyWWtgAxJ14V_PHTsCjhxbhusV179C1xa65b7bWyEK-z6XrB2CCvVGONmGCMCYswKY0EnXPp4PJc31saHGnW-AYEGaLmrYLmVqP66FESFZk6sJcbsl0s0foziaPUFMN7zaFFJQ2_dXhoc2Xp4pK-Me6fx_bmz2byI8IWn6a6DkgZsVrvcBpynV93miYIl4b4WZYJbgKA" alt="DIVERTEK IT graduate 6" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXlBykRr-hNXDGiVQSIprDjRBKXLEqZRqpX64270R-P1XYwbCBr8Uy3no-HvSQJqfsEbycL7eEpzcpphriT0ngN14-oKbF0qUeymEIpRlUeop0zCRtyRr-eD040VPtndH7FTj7jDB_bYznZWmQY0NlFnmd5LFYQ3kzr1kiTNpG-6SQNqFmKKtmP1RSqhbG3it1MlpV6aroyGZt-UWg9VW6H5dIlMI4uAh7fsl4Kmc" alt="DIVERTEK IT graduate 7" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgLrZW4J12W6fx6a5AuAzNykK0Nq1e9oOtTmFjYl8n7lh3JWyJLJ1xxjq3YGBR3CYyFg-evsDJeJ_b373S6u4c4Hx7Fd9YtagRK-pF6H81ik829pwzN9C6dmE0HBKTO_eJG4kleLgDKTaTAGqM5bNsRpZTsZDEk_PXWbb_YQ7M8r7IxHWd8Czm7jT_9f9Hq2sQDpt9AzatdMTyRz0hubgriJaTUt1M1GC519WE7KY" alt="DIVERTEK IT graduate 8" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_la4QNHIxw814PqRnW5QPsMTF6SmRU9e4K0CM6sk36RHfF3BVYODvCkniNpyivc73FoK1TQz3JxiKQRA3kn-WoetgKWl788f6_cT0bo9J_cq3ONBh_YvI_PHRE9EmhGJJJAxXZj0UXxVXZWwrWxu6-GQ4P1YwXi43_YlE96LsyjR1lHvHU06E1dn-ACrstOHrYk4nYiLA14CTTXbLmG9jNmILZvrQRTwUGQMilqY" alt="DIVERTEK IT graduate 1" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQDdg8EPjY1fUXIgbJcZY57mecskr6CsM4SgvBaTUgoOXtY4Hu8lyzTTwBSRJkVQhRsoHOwxf2zTzKijtnsvxOyRKPRVe-nNRRtMePxkuv-Bs-iZ_JKS8PgChYOXndeOYIxpM0Q2C-2c9raS7eWnrfj3wmoSr80cCjNSn0hrP1WWIKUzX3h9cc6ChUtCNpc9Pq-M4FKaNTvnLzA7SAQ6-shBg0HhoIqJ7AaEcPiEg" alt="DIVERTEK IT graduate 2" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEAY_65QaKhWwlJB0WLeURfZR06KbLNX9yHYuN9GyKZ62HGP9d-pZTVbTgdB3kayWBvSNgw6xNvKHF9lxDKmI7NtLDvy_Rqm8jyBPzH0_K04KHeYkn3dCXg_pXnVWHwKYYjRcW__je4PkVvZaB_2lmp4y-ipS3T5S7Z5xnkdN1OfhOAtx_ulf0fhGJYIFf-u66cZS2tkSapMGgyiE4mwq0nS5Zb6veuI9iTEflIcI" alt="DIVERTEK IT graduate 3" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpvsz-6DGWsLuHK0BU_f_LEyZi_bWpeV_RAzRIwf9fY0c7xu9O6VeKLupUwNWXlXBb9y4mTc-erI1QicedJnbnetTQoE_JvkCdnVmeLATq0qu5VSsaSGQYnQZRB7Tx6ShC7gt1LSjLpMHLMUmqOUGgNXBf17Th39L46YWobzChd6Z4xmLzVVwH1Mr7aUvViLfP3_o2a7it-Xwz2ghzPmIi3ASE5OlU8FaN2G1h6D0" alt="DIVERTEK IT graduate 4" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBje_gn5Kk_6TsXZe50FQ2DU7xhvzNNSsLpW2x3jQQdryvGtcSsS1qwFp0GopHbjBHfVjkGDn6jwwW5xn4kNQQKC7rdVN6EFECYcuvhQLT9FdrydW3or9V6M8-3wy4AHKIcNMnVrlijX1UlqZBkXtK9rQYBtJLRJkmHucCnRbL3PcZGTuxp4UPqFPbxbI2o8UC5AgqczrDmfwy8_PQ_NsIpwpICpvjAUd2w-aH-kjw" alt="DIVERTEK IT graduate 5" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwdfshPtW0_72dJ9jst4xsEHHafC8668KqyWWtgAxJ14V_PHTsCjhxbhusV179C1xa65b7bWyEK-z6XrB2CCvVGONmGCMCYswKY0EnXPp4PJc31saHGnW-AYEGaLmrYLmVqP66FESFZk6sJcbsl0s0foziaPUFMN7zaFFJQ2_dXhoc2Xp4pK-Me6fx_bmz2byI8IWn6a6DkgZsVrvcBpynV93miYIl4b4WZYJbgKA" alt="DIVERTEK IT graduate 6" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXlBykRr-hNXDGiVQSIprDjRBKXLEqZRqpX64270R-P1XYwbCBr8Uy3no-HvSQJqfsEbycL7eEpzcpphriT0ngN14-oKbF0qUeymEIpRlUeop0zCRtyRr-eD040VPtndH7FTj7jDB_bYznZWmQY0NlFnmd5LFYQ3kzr1kiTNpG-6SQNqFmKKtmP1RSqhbG3it1MlpV6aroyGZt-UWg9VW6H5dIlMI4uAh7fsl4Kmc" alt="DIVERTEK IT graduate 7" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgLrZW4J12W6fx6a5AuAzNykK0Nq1e9oOtTmFjYl8n7lh3JWyJLJ1xxjq3YGBR3CYyFg-evsDJeJ_b373S6u4c4Hx7Fd9YtagRK-pF6H81ik829pwzN9C6dmE0HBKTO_eJG4kleLgDKTaTAGqM5bNsRpZTsZDEk_PXWbb_YQ7M8r7IxHWd8Czm7jT_9f9Hq2sQDpt9AzatdMTyRz0hubgriJaTUt1M1GC519WE7KY" alt="DIVERTEK IT graduate 8" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_la4QNHIxw814PqRnW5QPsMTF6SmRU9e4K0CM6sk36RHfF3BVYODvCkniNpyivc73FoK1TQz3JxiKQRA3kn-WoetgKWl788f6_cT0bo9J_cq3ONBh_YvI_PHRE9EmhGJJJAxXZj0UXxVXZWwrWxu6-GQ4P1YwXi43_YlE96LsyjR1lHvHU06E1dn-ACrstOHrYk4nYiLA14CTTXbLmG9jNmILZvrQRTwUGQMilqY" alt="DIVERTEK IT graduate 1" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQDdg8EPjY1fUXIgbJcZY57mecskr6CsM4SgvBaTUgoOXtY4Hu8lyzTTwBSRJkVQhRsoHOwxf2zTzKijtnsvxOyRKPRVe-nNRRtMePxkuv-Bs-iZ_JKS8PgChYOXndeOYIxpM0Q2C-2c9raS7eWnrfj3wmoSr80cCjNSn0hrP1WWIKUzX3h9cc6ChUtCNpc9Pq-M4FKaNTvnLzA7SAQ6-shBg0HhoIqJ7AaEcPiEg" alt="DIVERTEK IT graduate 2" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEAY_65QaKhWwlJB0WLeURfZR06KbLNX9yHYuN9GyKZ62HGP9d-pZTVbTgdB3kayWBvSNgw6xNvKHF9lxDKmI7NtLDvy_Rqm8jyBPzH0_K04KHeYkn3dCXg_pXnVWHwKYYjRcW__je4PkVvZaB_2lmp4y-ipS3T5S7Z5xnkdN1OfhOAtx_ulf0fhGJYIFf-u66cZS2tkSapMGgyiE4mwq0nS5Zb6veuI9iTEflIcI" alt="DIVERTEK IT graduate 3" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpvsz-6DGWsLuHK0BU_f_LEyZi_bWpeV_RAzRIwf9fY0c7xu9O6VeKLupUwNWXlXBb9y4mTc-erI1QicedJnbnetTQoE_JvkCdnVmeLATq0qu5VSsaSGQYnQZRB7Tx6ShC7gt1LSjLpMHLMUmqOUGgNXBf17Th39L46YWobzChd6Z4xmLzVVwH1Mr7aUvViLfP3_o2a7it-Xwz2ghzPmIi3ASE5OlU8FaN2G1h6D0" alt="DIVERTEK IT graduate 4" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBje_gn5Kk_6TsXZe50FQ2DU7xhvzNNSsLpW2x3jQQdryvGtcSsS1qwFp0GopHbjBHfVjkGDn6jwwW5xn4kNQQKC7rdVN6EFECYcuvhQLT9FdrydW3or9V6M8-3wy4AHKIcNMnVrlijX1UlqZBkXtK9rQYBtJLRJkmHucCnRbL3PcZGTuxp4UPqFPbxbI2o8UC5AgqczrDmfwy8_PQ_NsIpwpICpvjAUd2w-aH-kjw" alt="DIVERTEK IT graduate 5" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwdfshPtW0_72dJ9jst4xsEHHafC8668KqyWWtgAxJ14V_PHTsCjhxbhusV179C1xa65b7bWyEK-z6XrB2CCvVGONmGCMCYswKY0EnXPp4PJc31saHGnW-AYEGaLmrYLmVqP66FESFZk6sJcbsl0s0foziaPUFMN7zaFFJQ2_dXhoc2Xp4pK-Me6fx_bmz2byI8IWn6a6DkgZsVrvcBpynV93miYIl4b4WZYJbgKA" alt="DIVERTEK IT graduate 6" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXlBykRr-hNXDGiVQSIprDjRBKXLEqZRqpX64270R-P1XYwbCBr8Uy3no-HvSQJqfsEbycL7eEpzcpphriT0ngN14-oKbF0qUeymEIpRlUeop0zCRtyRr-eD040VPtndH7FTj7jDB_bYznZWmQY0NlFnmd5LFYQ3kzr1kiTNpG-6SQNqFmKKtmP1RSqhbG3it1MlpV6aroyGZt-UWg9VW6H5dIlMI4uAh7fsl4Kmc" alt="DIVERTEK IT graduate 7" class="w-full h-full object-cover">
+        </div>
+      </div><div class="grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500 scale-90 opacity-55">
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgLrZW4J12W6fx6a5AuAzNykK0Nq1e9oOtTmFjYl8n7lh3JWyJLJ1xxjq3YGBR3CYyFg-evsDJeJ_b373S6u4c4Hx7Fd9YtagRK-pF6H81ik829pwzN9C6dmE0HBKTO_eJG4kleLgDKTaTAGqM5bNsRpZTsZDEk_PXWbb_YQ7M8r7IxHWd8Czm7jT_9f9Hq2sQDpt9AzatdMTyRz0hubgriJaTUt1M1GC519WE7KY" alt="DIVERTEK IT graduate 8" class="w-full h-full object-cover">
+        </div>
+      </div></div>
+</div>
+<!-- Side Round Arrow Buttons -->
+<button aria-label="Previous graduate" class="absolute top-1/2 -translate-y-1/2 left-1 md:-left-4 z-20 w-11 h-11 rounded-full bg-white text-[#0B1B2B] shadow-lg flex items-center justify-center hover:bg-[#0B9D8F] hover:text-white transition-colors" id="graduates-prev" type="button">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button aria-label="Next graduate" class="absolute top-1/2 -translate-y-1/2 right-1 md:-right-4 z-20 w-11 h-11 rounded-full bg-white text-[#0B1B2B] shadow-lg flex items-center justify-center hover:bg-[#0B9D8F] hover:text-white transition-colors" id="graduates-next" type="button">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+<!-- Dots below -->
+<div class="flex items-center justify-center gap-2 mt-6" id="graduates-dots"><button type="button" aria-label="Graduate slide 1" class="h-2 rounded-full transition-all w-2 bg-white/30"></button><button type="button" aria-label="Graduate slide 2" class="h-2 rounded-full transition-all w-2 bg-white/30"></button><button type="button" aria-label="Graduate slide 3" class="h-2 rounded-full transition-all w-2 bg-white/30"></button><button type="button" aria-label="Graduate slide 4" class="h-2 rounded-full transition-all w-2 bg-white/30"></button><button type="button" aria-label="Graduate slide 5" class="h-2 rounded-full transition-all w-2 bg-white/30"></button><button type="button" aria-label="Graduate slide 6" class="h-2 rounded-full transition-all w-6 bg-[#1AD2F0]"></button><button type="button" aria-label="Graduate slide 7" class="h-2 rounded-full transition-all w-2 bg-white/30"></button><button type="button" aria-label="Graduate slide 8" class="h-2 rounded-full transition-all w-2 bg-white/30"></button></div>
+</div>
+</div>
+</section>
+<!-- SECTION 6: LEARNER FEEDBACK (pale mint #E8F8F6) -->
+<section class="relative py-[56px] md:py-[80px] lg:py-[96px] bg-[#E8F8F6] dotted-bg overflow-hidden">
+<div class="absolute -top-20 -left-20 w-72 h-72 rounded-full bg-[#0B9D8F]/10 pointer-events-none"></div>
+<div class="absolute -bottom-24 right-10 w-80 h-80 rounded-full bg-white/50 pointer-events-none"></div>
+<div class="relative z-10 max-w-[1200px] mx-auto px-5 md:px-8 lg:px-[max(40px,8%)] grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<div class="lg:col-span-5 reveal-on-scroll is-visible">
+<span class="font-['DM_Sans'] font-semibold text-[13px] text-[#0B9D8F] uppercase tracking-widest block mb-2">TESTIMONIALS</span>
+<h2 class="font-['Outfit'] font-bold text-[28px] md:text-[32px] lg:text-[40px] leading-[1.2] text-[#0B1B2B] mb-2">
+          Our Learner <span class="text-[#0B9D8F]">feedback</span>
+</h2>
+<svg class="w-24 h-2.5 mb-4 text-[#0B9D8F]" fill="none" viewBox="0 0 100 12" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 9C32 2 68 2 98 9" stroke="currentColor" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+<p class="font-['DM_Sans'] text-[15px] lg:text-[16px] leading-[1.6] text-gray-700 mb-6">
+          Discover what our students are saying about their experience at DIVERTEK. Real stories, real impact, real results.
+        </p>
+<div class="flex flex-col items-start gap-5">
+<a class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-[#0B9D8F] hover:bg-[#077A78] text-white font-['DM_Sans'] font-bold text-[15px] shadow-sm hover:shadow-md transition-all" href="#programs">
+            Start Your Program
+          </a>
+<div class="flex items-center gap-3">
+<button aria-label="Previous testimonial" class="w-11 h-11 rounded-full bg-white shadow-sm flex items-center justify-center text-[#0B1B2B] hover:bg-[#0B9D8F] hover:text-white transition-colors" id="testimonial-prev" type="button">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button aria-label="Next testimonial" class="w-11 h-11 rounded-full bg-white shadow-sm flex items-center justify-center text-[#0B1B2B] hover:bg-[#0B9D8F] hover:text-white transition-colors" id="testimonial-next" type="button">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 overflow-hidden">
+<div class="flex transition-transform duration-500 ease-out" id="testimonials-track" style="transform: translateX(0%);">
+<!-- Testimonial cards rendered by JS -->
+<div class="w-full lg:w-1/2 shrink-0 px-3 flex flex-col justify-between">
+        <div class="bg-white rounded-[16px] p-7 shadow-[0_15px_40px_rgba(11,27,43,0.06)] flex-1 flex flex-col">
+          <span class="material-symbols-outlined text-4xl text-[#0B9D8F] mb-3 leading-none">format_quote</span>
+          <p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700">"Driving Uber before DIVERTEK, the Security+ training and labs gave me the skills to land a stable role as a Cybersecurity Analyst within a month."</p>
+        </div>
+        <div class="flex items-center gap-3.5 mt-5 px-2">
+          <div class="w-12 h-12 rounded-full bg-white text-[#0B9D8F] shadow-sm flex items-center justify-center font-['Outfit'] font-bold text-[20px] shrink-0 border border-[#0B9D8F]/20">
+            M
+          </div>
+          <div>
+            <h4 class="font-['Outfit'] text-[20px] font-bold text-[#0B1B2B]">Mohamed K.</h4>
+            <p class="font-['DM_Sans'] text-[13px] text-[#6b7b70]">Cybersecurity Analyst</p>
+          </div>
+        </div>
+      </div><div class="w-full lg:w-1/2 shrink-0 px-3 flex flex-col justify-between">
+        <div class="bg-white rounded-[16px] p-7 shadow-[0_15px_40px_rgba(11,27,43,0.06)] flex-1 flex flex-col">
+          <span class="material-symbols-outlined text-4xl text-[#0B9D8F] mb-3 leading-none">format_quote</span>
+          <p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700">"Unsure about working in Tech, DIVERTEK believed in me. With Security+ prep and guidance, I landed my first Cybersecurity Support role."</p>
+        </div>
+        <div class="flex items-center gap-3.5 mt-5 px-2">
+          <div class="w-12 h-12 rounded-full bg-white text-[#0B9D8F] shadow-sm flex items-center justify-center font-['Outfit'] font-bold text-[20px] shrink-0 border border-[#0B9D8F]/20">
+            S
+          </div>
+          <div>
+            <h4 class="font-['Outfit'] text-[20px] font-bold text-[#0B1B2B]">Sara M.</h4>
+            <p class="font-['DM_Sans'] text-[13px] text-[#6b7b70]">Cybersecurity Support Specialist</p>
+          </div>
+        </div>
+      </div><div class="w-full lg:w-1/2 shrink-0 px-3 flex flex-col justify-between">
+        <div class="bg-white rounded-[16px] p-7 shadow-[0_15px_40px_rgba(11,27,43,0.06)] flex-1 flex flex-col">
+          <span class="material-symbols-outlined text-4xl text-[#0B9D8F] mb-3 leading-none">format_quote</span>
+          <p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700">"At home with no clear direction until a DIVERTEK workshop opened my eyes. With Security+ training and support, I started my first SOC Analyst role in just three weeks."</p>
+        </div>
+        <div class="flex items-center gap-3.5 mt-5 px-2">
+          <div class="w-12 h-12 rounded-full bg-white text-[#0B9D8F] shadow-sm flex items-center justify-center font-['Outfit'] font-bold text-[20px] shrink-0 border border-[#0B9D8F]/20">
+            A
+          </div>
+          <div>
+            <h4 class="font-['Outfit'] text-[20px] font-bold text-[#0B1B2B]">Amina H.</h4>
+            <p class="font-['DM_Sans'] text-[13px] text-[#6b7b70]">Junior SOC Analyst</p>
+          </div>
+        </div>
+      </div><div class="w-full lg:w-1/2 shrink-0 px-3 flex flex-col justify-between">
+        <div class="bg-white rounded-[16px] p-7 shadow-[0_15px_40px_rgba(11,27,43,0.06)] flex-1 flex flex-col">
+          <span class="material-symbols-outlined text-4xl text-[#0B9D8F] mb-3 leading-none">format_quote</span>
+          <p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700">"Lifting boxes in a warehouse before DIVERTEK, A+ training and coaching helped me land my first Service Desk role and start a career."</p>
+        </div>
+        <div class="flex items-center gap-3.5 mt-5 px-2">
+          <div class="w-12 h-12 rounded-full bg-white text-[#0B9D8F] shadow-sm flex items-center justify-center font-['Outfit'] font-bold text-[20px] shrink-0 border border-[#0B9D8F]/20">
+            K
+          </div>
+          <div>
+            <h4 class="font-['Outfit'] text-[20px] font-bold text-[#0B1B2B]">Khalid M.</h4>
+            <p class="font-['DM_Sans'] text-[13px] text-[#6b7b70]">IT Service Desk Technician</p>
+          </div>
+        </div>
+      </div><div class="w-full lg:w-1/2 shrink-0 px-3 flex flex-col justify-between">
+        <div class="bg-white rounded-[16px] p-7 shadow-[0_15px_40px_rgba(11,27,43,0.06)] flex-1 flex flex-col">
+          <span class="material-symbols-outlined text-4xl text-[#0B9D8F] mb-3 leading-none">format_quote</span>
+          <p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700">"Working retail with no IT experience, the A+ certification and labs helped me get interviews and land my first IT support role."</p>
+        </div>
+        <div class="flex items-center gap-3.5 mt-5 px-2">
+          <div class="w-12 h-12 rounded-full bg-white text-[#0B9D8F] shadow-sm flex items-center justify-center font-['Outfit'] font-bold text-[20px] shrink-0 border border-[#0B9D8F]/20">
+            A
+          </div>
+          <div>
+            <h4 class="font-['Outfit'] text-[20px] font-bold text-[#0B1B2B]">Adam S.</h4>
+            <p class="font-['DM_Sans'] text-[13px] text-[#6b7b70]">IT Support Specialist</p>
+          </div>
+        </div>
+      </div></div>
+</div>
+</div>
+</section>
+<!-- SECTION 7: FAQ (white) -->
+<section class="relative py-[56px] md:py-[80px] lg:py-[96px] bg-white overflow-hidden">
+<div class="dotted-bg hidden lg:block absolute top-16 left-6 w-32 h-64 opacity-60 pointer-events-none"></div>
+<div class="dotted-bg hidden lg:block absolute bottom-16 right-6 w-32 h-64 opacity-60 pointer-events-none"></div>
+<div class="relative z-10 max-w-[1200px] mx-auto px-5 md:px-8 lg:px-[max(40px,8%)]">
+<div class="text-center max-w-[760px] mx-auto mb-12 reveal-on-scroll is-visible">
+<span class="font-['DM_Sans'] font-semibold text-[13px] text-[#6b7b70] uppercase tracking-widest block mb-2">FAQ'S</span>
+<h2 class="font-['Outfit'] font-bold text-[28px] md:text-[32px] lg:text-[40px] leading-[1.2] text-[#0B1B2B] mb-2">
+          Frequently Asked Questions
+        </h2>
+<svg class="w-24 h-2.5 mx-auto mb-4 text-[#0B9D8F]" fill="none" viewBox="0 0 100 12" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 9C32 2 68 2 98 9" stroke="currentColor" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+<p class="font-['DM_Sans'] text-[15px] lg:text-[16px] leading-[1.6] text-gray-700 max-w-[760px] mx-auto">
+          FAQs about DIVERTEK: Your resource for inquiries about our services and products. We're here to assist with any questions!
+        </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-5" id="faq-container">
+<!-- FAQ items rendered by JS -->
+<div class="rounded-[8px] bg-white border border-[#dce2f6] overflow-hidden self-start">
+        <button type="button" class="faq-toggle w-full flex items-center justify-between gap-4 p-5 text-left transition-all bg-[#0B9D8F] text-white">
+          <span class="font-['Outfit'] text-[18px] font-semibold">Which certifications can I earn at DIVERTEK?</span>
+          <span class="material-symbols-outlined shrink-0 transition-transform duration-300 rotate-180">expand_more</span>
+        </button>
+        <div class="faq-body px-5 bg-[#f9f9ff] py-4 block font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700">
+          Our programs prepare you for industry-recognized certifications from CompTIA (such as A+ and Security+), Cisco, and Microsoft 365.
+        </div>
+      </div><div class="rounded-[8px] bg-white border border-[#dce2f6] overflow-hidden self-start">
+        <button type="button" class="faq-toggle w-full flex items-center justify-between gap-4 p-5 text-left transition-all bg-white text-[#0B1B2B]">
+          <span class="font-['Outfit'] text-[18px] font-semibold">Are CompTIA and Cisco certifications accepted by the Government of Canada?</span>
+          <span class="material-symbols-outlined shrink-0 transition-transform duration-300 ">expand_more</span>
+        </button>
+        <div class="faq-body px-5 bg-[#f9f9ff] hidden font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700">
+          CompTIA and Cisco certifications are recognized worldwide by employers. Contact us to learn how they fit your career goals.
+        </div>
+      </div><div class="rounded-[8px] bg-white border border-[#dce2f6] overflow-hidden self-start">
+        <button type="button" class="faq-toggle w-full flex items-center justify-between gap-4 p-5 text-left transition-all bg-white text-[#0B1B2B]">
+          <span class="font-['Outfit'] text-[18px] font-semibold">Does DIVERTEK provide hands-on labs for Cisco, Ethical Hacking, and Penetration Testing?</span>
+          <span class="material-symbols-outlined shrink-0 transition-transform duration-300 ">expand_more</span>
+        </button>
+        <div class="faq-body px-5 bg-[#f9f9ff] hidden font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700">
+          Yes. Every track blends hands-on labs with real-world projects.
+        </div>
+      </div><div class="rounded-[8px] bg-white border border-[#dce2f6] overflow-hidden self-start">
+        <button type="button" class="faq-toggle w-full flex items-center justify-between gap-4 p-5 text-left transition-all bg-white text-[#0B1B2B]">
+          <span class="font-['Outfit'] text-[18px] font-semibold">How does DIVERTEK prepare me for the job market beyond technical training?</span>
+          <span class="material-symbols-outlined shrink-0 transition-transform duration-300 ">expand_more</span>
+        </button>
+        <div class="faq-body px-5 bg-[#f9f9ff] hidden font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700">
+          You work 1-on-1 with IT professionals to build a real portfolio, practice mock interviews, and get job-ready.
+        </div>
+      </div><div class="rounded-[8px] bg-white border border-[#dce2f6] overflow-hidden self-start">
+        <button type="button" class="faq-toggle w-full flex items-center justify-between gap-4 p-5 text-left transition-all bg-white text-[#0B1B2B]">
+          <span class="font-['Outfit'] text-[18px] font-semibold">Does DIVERTEK offer flexible learning formats?</span>
+          <span class="material-symbols-outlined shrink-0 transition-transform duration-300 ">expand_more</span>
+        </button>
+        <div class="faq-body px-5 bg-[#f9f9ff] hidden font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700">
+          Yes. Choose evenings, weekends, or full-time, and study in French or English.
+        </div>
+      </div><div class="rounded-[8px] bg-white border border-[#dce2f6] overflow-hidden self-start">
+        <button type="button" class="faq-toggle w-full flex items-center justify-between gap-4 p-5 text-left transition-all bg-white text-[#0B1B2B]">
+          <span class="font-['Outfit'] text-[18px] font-semibold">How long do DIVERTEK programs take to complete?</span>
+          <span class="material-symbols-outlined shrink-0 transition-transform duration-300 ">expand_more</span>
+        </button>
+        <div class="faq-body px-5 bg-[#f9f9ff] hidden font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700">
+          Our accelerated programs run 8-12 weeks.
+        </div>
+      </div></div>
+</div>
+</section>
+<!-- SECTION 7.5: CALL-TO-ACTION BAND (teal) -->
+<section class="relative py-[80px] bg-[#0B9D8F] overflow-hidden">
+<svg class="hidden md:block absolute top-1/2 -translate-y-1/2 left-10 w-20 h-10 text-white/40 pointer-events-none" fill="none" viewBox="0 0 80 28" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 8C10 2 18 2 26 8C34 14 42 14 50 8C58 2 66 2 74 8" stroke="currentColor" stroke-linecap="round" stroke-width="2.5"></path>
+<path d="M2 20C10 14 18 14 26 20C34 26 42 26 50 20C58 14 66 14 74 20" stroke="currentColor" stroke-linecap="round" stroke-width="2.5"></path>
+</svg>
+<div class="hidden md:block absolute -bottom-16 -right-16 w-48 h-48 rounded-full border-2 border-dashed border-white/35 pointer-events-none"></div>
+<div class="hidden sm:block absolute top-10 right-24 w-3 h-3 rounded-full bg-white/40 pointer-events-none"></div>
+<div class="hidden sm:block absolute bottom-10 left-32 w-2.5 h-2.5 rounded-full bg-[#FFC145] pointer-events-none"></div>
+<div class="relative z-10 max-w-[1200px] mx-auto px-5 md:px-8 lg:px-[max(40px,8%)] text-center reveal-on-scroll is-visible">
+<h2 class="font-['Outfit'] font-bold text-[28px] md:text-[32px] lg:text-[40px] leading-[1.2] text-white mb-7 max-w-2xl mx-auto">
+        Launch your IT career in weeks, not years.
+      </h2>
+<div class="flex flex-wrap items-center justify-center gap-4">
+<a class="inline-flex items-center gap-2 px-7 py-3.5 rounded-lg bg-white text-[#0B9D8F] font-['DM_Sans'] font-bold text-[15px] shadow-lg hover:bg-[#E8F8F6] hover:-translate-y-0.5 transition-all duration-200" href="#programs">
+<span>Enroll Today</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-2 px-7 py-3.5 rounded-lg border-2 border-white text-white font-['DM_Sans'] font-bold text-[15px] hover:bg-white/10 transition-all duration-200" href="#contact">
+<span>Book a Call Today</span>
+</a>
+</div>
+</div>
+</section>
+<!-- SECTION 8: FOOTER (deep navy #0B1B2B) -->
+<footer class="bg-[#0B1B2B] text-white/85 pt-14 pb-8" id="contact">
+<div class="max-w-[1200px] mx-auto px-5 md:px-8 lg:px-[max(40px,8%)]">
+<!-- Part A: Contact Strip -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 pb-12 border-b border-white/10">
+<div class="flex items-center gap-4 md:pr-6 md:border-r md:border-white/10">
+<div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-[#1AD2F0] shrink-0">
+<span class="material-symbols-outlined">calendar_month</span>
+</div>
+<div>
+<p class="font-['DM_Sans'] text-[14px] text-white/65">Book a call</p>
+<p class="font-['DM_Sans'] font-bold text-[15px] text-white">Schedule online</p>
+</div>
+</div>
+<div class="flex items-center gap-4 md:px-6 md:border-r md:border-white/10">
+<div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-[#1AD2F0] shrink-0">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="font-['DM_Sans'] text-[14px] text-white/65">Email us 24/7:</p>
+<a class="font-['DM_Sans'] font-bold text-[15px] text-white hover:text-[#1AD2F0] transition-colors" href="mailto:DivertekSolutions@divertek.ca">DivertekSolutions@divertek.ca</a>
+</div>
+</div>
+<div class="flex items-center gap-4 md:pl-6">
+<div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-[#1AD2F0] shrink-0">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="font-['DM_Sans'] text-[14px] text-white/65">Our location:</p>
+<p class="font-['DM_Sans'] font-bold text-[15px] text-white">Ottawa, Ontario, Canada</p>
+</div>
+</div>
+</div>
+<!-- Part B: Footer Card -->
+<div class="my-10 bg-white/5 rounded-2xl p-8 md:p-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8">
+<!-- Brand Column (Dark background -> White Circle Logo) -->
+<div class="lg:col-span-4">
+<a class="inline-flex items-center gap-3 mb-4" href="#home">
+<div class="w-[56px] h-[56px] rounded-full bg-white shadow-sm flex items-center justify-center shrink-0"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM2kkr9i4qOokReN4Nf2hCyVkmFxHraAnZIGJi1WqLqGBQSGyhYVtRevBYTmDh8GoYLe1dG_u1QiLkg5T8JLGaCBmveitcxyof4m184II5obLTChRwn_GPtgu_C2CgdA3mw6FRz30S0gm-8a1a_gyG9Udv2Kn2se8s8edsHy2PRiP15T2YwVcfnIXpMoWH545YtUAZyUHRNzf2VI1z4lUK4s2bb7e2cxOPwvgBINMQM-WdlB77XubJ" alt="DIVERTEK Icon" class="w-8 h-8 object-contain"></div>
+<div class="flex flex-col leading-none">
+<span class="font-['Outfit'] font-extrabold text-[20px] tracking-wide text-white">DIVERTEK</span>
+<span class="font-['DM_Sans'] font-semibold text-[9px] tracking-[0.24em] text-white/90 mt-0.5">SOLUTIONS</span>
+</div>
+</a>
+<p class="font-['DM_Sans'] text-[14px] leading-[1.6] text-white/70 mb-6">
+            Join a practical, job-ready IT program, taught in French &amp; English, with support every step of the way.
+          </p>
+<p class="font-['DM_Sans'] font-semibold text-[13px] text-white mb-3">FOLLOW US ON:</p>
+<div class="flex items-center gap-3">
+<a aria-label="Instagram" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-white/85 hover:bg-[#1AD2F0] hover:text-[#0B1B2B] transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">photo_camera</span>
+</a>
+<a aria-label="Facebook" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-white/85 hover:bg-[#1AD2F0] hover:text-[#0B1B2B] transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">public</span>
+</a>
+<a aria-label="TikTok" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-white/85 hover:bg-[#1AD2F0] hover:text-[#0B1B2B] transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">music_note</span>
+</a>
+<a aria-label="YouTube" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-white/85 hover:bg-[#1AD2F0] hover:text-[#0B1B2B] transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">play_circle</span>
+</a>
+</div>
+</div>
+<!-- Navigation -->
+<div class="lg:col-span-2">
+<h4 class="font-['Outfit'] font-bold text-[18px] text-white mb-2">Navigation</h4>
+<div class="flex items-center gap-1 mb-4">
+<span class="w-6 h-0.5 bg-[#0B9D8F]"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-[#1AD2F0]"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-[#1AD2F0]"></span>
+</div>
+<ul class="space-y-2.5 font-['DM_Sans'] text-[14px] text-white/70">
+<li><a class="hover:text-[#1AD2F0] transition-colors" href="#home">Home</a></li>
+<li><a class="hover:text-[#1AD2F0] transition-colors" href="#about">About</a></li>
+<li><a class="hover:text-[#1AD2F0] transition-colors" href="#programs">Programs</a></li>
+</ul>
+</div>
+<!-- Support -->
+<div class="lg:col-span-2">
+<h4 class="font-['Outfit'] font-bold text-[18px] text-white mb-2">Support</h4>
+<div class="flex items-center gap-1 mb-4">
+<span class="w-6 h-0.5 bg-[#0B9D8F]"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-[#1AD2F0]"></span>
+</div>
+<ul class="space-y-2.5 font-['DM_Sans'] text-[14px] text-white/70">
+<li><a class="hover:text-[#1AD2F0] transition-colors" href="#faq-container">FAQ</a></li>
+<li><a class="hover:text-[#1AD2F0] transition-colors" href="#contact">Contact</a></li>
+</ul>
+</div>
+<!-- Legal / Policies -->
+<div class="lg:col-span-2">
+<h4 class="font-['Outfit'] font-bold text-[18px] text-white mb-2">Legal / Policies</h4>
+<div class="flex items-center gap-1 mb-4">
+<span class="w-6 h-0.5 bg-[#0B9D8F]"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-[#1AD2F0]"></span>
+</div>
+<ul class="space-y-2.5 font-['DM_Sans'] text-[14px] text-white/70">
+<li><a class="hover:text-[#1AD2F0] transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-[#1AD2F0] transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-[#1AD2F0] transition-colors" href="#">Cookies Policy</a></li>
+</ul>
+</div>
+<!-- Newsletter -->
+<div class="lg:col-span-2">
+<h4 class="font-['Outfit'] font-bold text-[18px] text-white mb-2">Newsletter</h4>
+<div class="flex items-center gap-1 mb-4">
+<span class="w-6 h-0.5 bg-[#0B9D8F]"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-[#1AD2F0]"></span>
+</div>
+<form class="space-y-3" onsubmit="event.preventDefault();">
+<div class="relative">
+<input class="w-full rounded-lg bg-white/10 border border-white/15 text-white placeholder-white/60 px-3.5 py-2.5 pr-9 font-['DM_Sans'] text-[14px] focus:outline-none focus:ring-2 focus:ring-[#1AD2F0]" placeholder="Enter Your Email" type="email">
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-white/60 text-lg">mail</span>
+</div>
+<button class="w-full py-2.5 rounded-lg bg-[#0B9D8F] hover:bg-[#077A78] text-white font-['DM_Sans'] font-bold text-[15px] hover:shadow-md transition-all" type="submit">
+              Submit
+            </button>
+<div class="flex justify-end gap-0.5 text-[#1AD2F0]/70">
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</div>
+</form>
+</div>
+</div>
+<!-- Part C: Bottom Bar -->
+<div class="pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 font-['DM_Sans'] text-[14px] text-white/65">
+<p>© 2026 <span class="text-[#1AD2F0]">DIVERTEK Solutions</span>. All rights reserved.</p>
+<p>
+          Designed by
+          <a class="text-[#1AD2F0] hover:underline" href="https://www.upwork.com/freelancers/~0141fa257f8ffda830?mp_source=share" rel="noopener noreferrer" target="_blank">
+            Muhammad Mubashir Ali
+          </a>
+</p>
+</div>
+</div>
+</footer>
+<!-- Scroll to Top Button -->
+<button aria-label="Scroll to top" class="fixed bottom-6 right-6 z-40 w-11 h-11 rounded-full bg-white ring-2 ring-[#0B9D8F]/20 shadow-lg flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 hover:-translate-y-1 hover:bg-[#0B9D8F] group" id="scroll-to-top" type="button">
+<span class="material-symbols-outlined text-[#0B9D8F] group-hover:text-white font-bold">arrow_upward</span>
+</button>
+<script>
+    // Header scroll behavior
+    const mainHeader = document.getElementById('main-header');
+    const logoTransparent = document.getElementById('header-logo-transparent');
+    const logoSticky = document.getElementById('header-logo-sticky');
+    const headerNavLinks = document.querySelectorAll('#header-nav a');
+    const headerLoginBtn = document.getElementById('header-login-btn');
+    const mobileMenuOpenBtn = document.getElementById('mobile-menu-open');
+
+    function updateHeaderOnScroll() {
+      if (window.scrollY > 40) {
+        mainHeader.classList.remove('bg-transparent');
+        mainHeader.classList.add('bg-white', 'shadow-sm');
+        logoTransparent.classList.add('hidden');
+        logoSticky.classList.remove('hidden');
+        logoSticky.classList.add('flex');
+        headerNavLinks.forEach(link => {
+          link.classList.remove('text-white', 'hover:text-white/80');
+          link.classList.add('text-[#0B1B2B]', 'hover:text-[#0B9D8F]');
+        });
+        headerLoginBtn.classList.remove('bg-white', 'text-[#0B1B2B]', 'hover:bg-[#E8F8F6]');
+        headerLoginBtn.classList.add('bg-[#0B9D8F]', 'text-white', 'hover:bg-[#077A78]');
+        mobileMenuOpenBtn.classList.remove('text-white', 'hover:bg-white/10');
+        mobileMenuOpenBtn.classList.add('text-[#0B1B2B]', 'hover:bg-[#E8F8F6]');
+      } else {
+        mainHeader.classList.add('bg-transparent');
+        mainHeader.classList.remove('bg-white', 'shadow-sm');
+        logoTransparent.classList.remove('hidden');
+        logoSticky.classList.add('hidden');
+        logoSticky.classList.remove('flex');
+        headerNavLinks.forEach(link => {
+          link.classList.add('text-white', 'hover:text-white/80');
+          link.classList.remove('text-[#0B1B2B]', 'hover:text-[#0B9D8F]');
+        });
+        headerLoginBtn.classList.add('bg-white', 'text-[#0B1B2B]', 'hover:bg-[#E8F8F6]');
+        headerLoginBtn.classList.remove('bg-[#0B9D8F]', 'text-white', 'hover:bg-[#077A78]');
+        mobileMenuOpenBtn.classList.add('text-white', 'hover:bg-white/10');
+        mobileMenuOpenBtn.classList.remove('text-[#0B1B2B]', 'hover:bg-[#E8F8F6]');
+      }
+    }
+    window.addEventListener('scroll', updateHeaderOnScroll);
+    updateHeaderOnScroll();
+
+    // Mobile Sidebar
+    const openBtn = document.getElementById('mobile-menu-open');
+    const closeBtn = document.getElementById('mobile-menu-close');
+    const sidebar = document.getElementById('mobile-sidebar');
+    const overlay = document.getElementById('mobile-sidebar-overlay');
+    const navLinks = document.querySelectorAll('.mobile-nav-link');
+
+    function openSidebar() {
+      overlay.classList.remove('hidden');
+      setTimeout(() => overlay.classList.remove('opacity-0'), 10);
+      sidebar.classList.remove('translate-x-full');
+    }
+    function closeSidebar() {
+      overlay.classList.add('opacity-0');
+      sidebar.classList.add('translate-x-full');
+      setTimeout(() => overlay.classList.add('hidden'), 300);
+    }
+    openBtn.addEventListener('click', openSidebar);
+    closeBtn.addEventListener('click', closeSidebar);
+    overlay.addEventListener('click', closeSidebar);
+    navLinks.forEach(link => link.addEventListener('click', closeSidebar));
+
+    // Programs Data (10 cards in exact order with assigned images)
+    const programs = [
+      { title: "Cisco Certified Support Technician", desc: "Kickstart your IT career with a Cisco-recognized certification.", img: "https://lh3.googleusercontent.com/aida/ALJJyrAK0l9xfOUeau-G3ILBZug4xJ5tKYNb9E5zPx2e-N_6eqLRmxIm-9--KcR8AzBqhrnZWucJm8UYYxOL1pKx8mXLYNmDZVLriBRI0PJNABMZ30FgkkxYP6-D2Gn2BJjOKuSNFjz4Ibbxhm5TdhLgsJXqXR_6_LHKSb54EPwtOm2YG-ySwjKcFi7bkx4WRTW9Lf7EF8FMbjQqsw8Lor0gThDIE6CRJ5q1nfhtEPhJGbnq" },
+      { title: "Networking Basics", desc: "Learn the core concepts of networks, devices, and protocols.", img: "https://lh3.googleusercontent.com/aida-public/AB6AXuB-4opb0lhVI_F_R3nzGJ_DuT-DOHmOFOKQ2oG1lkI9b5MFZqwZ7NNHxG_4CTMeBEWDxRTIIThz7vaSiR4OvnTLoYBvjjKFawZoRtKUKanKXqAFP-0znONis9c7V3vIGt7yNK5wUdNofi_E3p74l8FG2pgUxGWKZ4XE-gljVr3T3HDPrKdnN4KIustPobZNJ9BTcJz3f1r45msqCNzZEbN6TvvgItNSw3fBB_eTQSc" },
+      { title: "Network Devices & Config", desc: "Hands-on training to set up and manage network devices.", img: "https://lh3.googleusercontent.com/aida-public/AB6AXuDiQee7CJhC1foCQJydweyIG21XaTjf5d96muE2eJ3hX2YywWiDM47Ai_-AcFhwz1djuxCYFgUFI8fq-ii89ZquRI_Zu8lk3DLNcp3H0LfSGVKKMLf_cJz33PxXZFNEJzKSTSVbsmzCzCilLPTKHyqt6HEwIqRANgPtIgtae1FrZvjaWk1C5bE6NQ4c5K_tGVqrLAN5J5dazsclxoXzOmzlKgiHT_TzzZc9eF_BXAQ" },
+      { title: "Network Addressing", desc: "Understand IP addressing and how it powers connectivity.", img: "https://lh3.googleusercontent.com/aida-public/AB6AXuBv_XTgfJbp3ziZMjI0_C757pAukBY9TOwRj_OyZ59S4pBC28g5YjovwtvW0DNfIKIqEQmOMQW_RdADMi__A-RQ85CN_yd5xyaaOy7ET9SY2QSwjVRGutPiy4FNfxkJp_kOwCIT8th-Qwq7iIrhZJuJdPtdhovjK6oPpIgOiLh5ZYah38z8plABzucBGsVAH6yZ6s8eMdqIyv4-65EaooO9ZZDBBohBXGPa9_FH0bA" },
+      { title: "Network Support & Security", desc: "Build skills to support and secure modern networks.", img: "https://lh3.googleusercontent.com/aida-public/AB6AXuBesA0N9pa_BGjeoGe8gYRbS1RoxugLZSUaKhe5S0aDYWJFLabjC6xzsFuRFJvk48vtKZpMAw3GkahimDtvf3yFOOuqpPSmPxwhBlHiScqE3Q1DliGbVpmBOh7d4XlFQSW-Q76mbt0g7XLR-HltLoG2vlab3h1SgFvczipATK1RSPKROrtTWwdoGo25cNpHGDxnQnzAkBz7HF7aMcv0gSAKIPutag8aWKCKpjwes64" },
+      { title: "Introduction to Cybersecurity", desc: "Get started with the fundamentals of cybersecurity.", img: "https://lh3.googleusercontent.com/aida-public/AB6AXuBJa-IBW8uoLzttJCvGZ9aZP19klRtr3fbuHXT27PgtbrGOSB9NL6oF15x_czGgUlzQWE7wRfJao4Feid5wRbWkuyOC_-zI2HqbdEIj6kTfcx9qVEOyPVCd1wILBlOJUbxDwjl9CIglRgvohQCptoZeIB3d95_w33p0C-ZAoI2iqc9Rqe9rkA6phVJkFSNiPV9Ozx3-BYZlMtlXNxnFet7BnHamMfte10PZ_XaSp6w" },
+      { title: "Endpoint Security", desc: "Protect devices and ensure data confidentiality.", img: "https://lh3.googleusercontent.com/aida-public/AB6AXuA40SsmGZznTR1OOcnpOo_xYI5KhqkQCF0caPvj9v0V6xMOmewCRo8pf3vB7bJbRPO1WcwHqB6Hv7L3T2dTe6LuS9DjesbNUaaL_3oCurTwfLLEs0K8H0nIyjHwhXjLZTCjlOSPLCMStCl1BUKybf7s5mI4J20fUSASNXRqZoOq1piVCu7E9gd7bC4TbTVoCkKUHaeo49DoXhDMhPotK2KKct4JVfNSqgETLnyVukY" },
+      { title: "Network Defense", desc: "Defend networks and monitor against cyber threats.", img: "https://lh3.googleusercontent.com/aida-public/AB6AXuBlBDYvz2-X1hHdmRKpaKcP4aOd4zd3jvciaiVTbJ2JA9a0k0xB05dhFUy6eEyLdNw3GDXMSeQts3PueZBEI6J_kBxt9fS-y2MCF5p6zr_HCwbxrFBJ2cYaVlI-6hC43yx-sAK1y-u591hm-HYhrjzDfrWEmSjp-VZDtVWMJJQA-y0iOjl4nUP8lcr7X8_8GW0Be-IZucThX6X2jf_uiyb5oEuUSlCz46K-vZr7C1A" },
+      { title: "Cyber Threat Management", desc: "Manage risks and respond to cyber threats effectively.", img: "https://lh3.googleusercontent.com/aida-public/AB6AXuBYU7XmZxxlr0Shwz3PNxVqr9Uttk-RknMipwVbxJQMP5kz8SQUjrv6Ho2Hr4UTSGzK3fB0EkVdCYmSFcSDSKTPVnyF5V0jW7nQLYtp6nideTRkAubpt9UJYJLz0SXRLh4vg035__r8kYHecixLu_Udz7w3Bewoxh5FzxN9iCIAPfZ5HVW4A9oBC8OdduhqR875QF6bTMizg8MUAXG3AQr-8YBaNSjp2wLiYwTvnCY" },
+      { title: "Red Team - Ethical Hacking & Pen Testing", desc: "Gain hands-on skills in ethical hacking and vulnerability testing.", img: "https://lh3.googleusercontent.com/aida/ALJJyrCdZSBCspXh5FNNzjlE8hoK_k3mcum53vS_wlnKquWCVqvDgO9E1WDPgLcZ6WAzNHWaQ_wFTT9gBwugeHevIX9bJVFe0AMJ5AgRpoWefznJCLof-N8SfJRFL4WcS8xj0Ryd1H4CJ0cIMc5hKxI1pdtaGx03l6VxNRcKhprFtD_HdbaEMdsC47MUKRF3TJYK5UxnHkgmfoxtT1RtNCcKXj2WAmE8PK91CVQv48lSWC-f" }
+    ];
+
+    const programsTrack = document.getElementById('programs-track');
+    const programsDots = document.getElementById('programs-dots');
+    let programIndex = 0;
+
+    programs.forEach((prog) => {
+      const card = document.createElement('div');
+      card.className = "w-1/2 lg:w-1/4 shrink-0 px-2.5";
+      card.innerHTML = `
+        <div class="bg-white rounded-xl overflow-hidden shadow-md shadow-[#0B1B2B]/5 hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 h-full flex flex-col">
+          <div class="relative aspect-video bg-[#0B1B2B] overflow-hidden">
+            <img src="${prog.img}" alt="${prog.title}" class="w-full h-full object-cover">
+            <span class="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error text-on-error font-['DM_Sans'] font-semibold text-[12px]">
+              <span class="material-symbols-outlined text-xs">schedule</span>
+              <span>8-12 weeks</span>
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-['Outfit'] font-bold text-[20px] leading-[1.3] text-[#0B1B2B] mb-2 line-clamp-2">${prog.title}</h3>
+              <p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700 mb-4 line-clamp-2">${prog.desc}</p>
+            </div>
+            <div>
+              <div class="border-t border-dashed border-outline-variant/60 pt-3 mb-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[#0B1B2B]/75 font-['DM_Sans'] font-semibold text-[12px]">
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">science</span>Hands-on labs</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">event_available</span>Flexible schedule</span>
+                <span class="inline-flex items-center gap-1"><span class="material-symbols-outlined text-sm text-[#0B9D8F]">verified</span>Certification prep</span>
+              </div>
+              <a href="#contact" class="inline-flex items-center gap-1 font-['DM_Sans'] font-bold text-[15px] text-[#0B9D8F] hover:text-[#077A78] transition-colors">
+                <span>Learn More →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      `;
+      programsTrack.appendChild(card);
+    });
+
+    function getVisiblePrograms() {
+      return window.innerWidth >= 1024 ? 4 : 2;
+    }
+
+    function updateProgramSlider() {
+      const visible = getVisiblePrograms();
+      const maxIndex = programs.length - visible;
+      if (programIndex > maxIndex) programIndex = 0;
+      if (programIndex < 0) programIndex = maxIndex;
+      const percent = (100 / visible) * programIndex;
+      programsTrack.style.transform = `translateX(-${percent}%)`;
+
+      programsDots.innerHTML = '';
+      for (let i = 0; i <= maxIndex; i++) {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.ariaLabel = `Slide ${i + 1}`;
+        dot.className = `h-2 rounded-full transition-all ${i === programIndex ? 'w-6 bg-[#0B9D8F]' : 'w-2 bg-[#0B9D8F]/30'}`;
+        dot.addEventListener('click', () => { programIndex = i; updateProgramSlider(); });
+        programsDots.appendChild(dot);
+      }
+    }
+
+    document.getElementById('programs-prev').addEventListener('click', () => { programIndex--; updateProgramSlider(); });
+    document.getElementById('programs-next').addEventListener('click', () => { programIndex++; updateProgramSlider(); });
+
+    let programAutoplay = setInterval(() => { programIndex++; updateProgramSlider(); }, 4500);
+    const sliderContainer = document.getElementById('programs-slider-container');
+    sliderContainer.addEventListener('mouseenter', () => clearInterval(programAutoplay));
+    sliderContainer.addEventListener('mouseleave', () => {
+      programAutoplay = setInterval(() => { programIndex++; updateProgramSlider(); }, 4500);
+    });
+    window.addEventListener('resize', updateProgramSlider);
+    updateProgramSlider();
+
+    // Graduates Infinite Loop Slider (8 images in exact requested order)
+    const graduateImages = [
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuC_la4QNHIxw814PqRnW5QPsMTF6SmRU9e4K0CM6sk36RHfF3BVYODvCkniNpyivc73FoK1TQz3JxiKQRA3kn-WoetgKWl788f6_cT0bo9J_cq3ONBh_YvI_PHRE9EmhGJJJAxXZj0UXxVXZWwrWxu6-GQ4P1YwXi43_YlE96LsyjR1lHvHU06E1dn-ACrstOHrYk4nYiLA14CTTXbLmG9jNmILZvrQRTwUGQMilqY",
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuCQDdg8EPjY1fUXIgbJcZY57mecskr6CsM4SgvBaTUgoOXtY4Hu8lyzTTwBSRJkVQhRsoHOwxf2zTzKijtnsvxOyRKPRVe-nNRRtMePxkuv-Bs-iZ_JKS8PgChYOXndeOYIxpM0Q2C-2c9raS7eWnrfj3wmoSr80cCjNSn0hrP1WWIKUzX3h9cc6ChUtCNpc9Pq-M4FKaNTvnLzA7SAQ6-shBg0HhoIqJ7AaEcPiEg",
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuBEAY_65QaKhWwlJB0WLeURfZR06KbLNX9yHYuN9GyKZ62HGP9d-pZTVbTgdB3kayWBvSNgw6xNvKHF9lxDKmI7NtLDvy_Rqm8jyBPzH0_K04KHeYkn3dCXg_pXnVWHwKYYjRcW__je4PkVvZaB_2lmp4y-ipS3T5S7Z5xnkdN1OfhOAtx_ulf0fhGJYIFf-u66cZS2tkSapMGgyiE4mwq0nS5Zb6veuI9iTEflIcI",
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuBpvsz-6DGWsLuHK0BU_f_LEyZi_bWpeV_RAzRIwf9fY0c7xu9O6VeKLupUwNWXlXBb9y4mTc-erI1QicedJnbnetTQoE_JvkCdnVmeLATq0qu5VSsaSGQYnQZRB7Tx6ShC7gt1LSjLpMHLMUmqOUGgNXBf17Th39L46YWobzChd6Z4xmLzVVwH1Mr7aUvViLfP3_o2a7it-Xwz2ghzPmIi3ASE5OlU8FaN2G1h6D0",
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuBje_gn5Kk_6TsXZe50FQ2DU7xhvzNNSsLpW2x3jQQdryvGtcSsS1qwFp0GopHbjBHfVjkGDn6jwwW5xn4kNQQKC7rdVN6EFECYcuvhQLT9FdrydW3or9V6M8-3wy4AHKIcNMnVrlijX1UlqZBkXtK9rQYBtJLRJkmHucCnRbL3PcZGTuxp4UPqFPbxbI2o8UC5AgqczrDmfwy8_PQ_NsIpwpICpvjAUd2w-aH-kjw",
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuAwdfshPtW0_72dJ9jst4xsEHHafC8668KqyWWtgAxJ14V_PHTsCjhxbhusV179C1xa65b7bWyEK-z6XrB2CCvVGONmGCMCYswKY0EnXPp4PJc31saHGnW-AYEGaLmrYLmVqP66FESFZk6sJcbsl0s0foziaPUFMN7zaFFJQ2_dXhoc2Xp4pK-Me6fx_bmz2byI8IWn6a6DkgZsVrvcBpynV93miYIl4b4WZYJbgKA",
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuBXlBykRr-hNXDGiVQSIprDjRBKXLEqZRqpX64270R-P1XYwbCBr8Uy3no-HvSQJqfsEbycL7eEpzcpphriT0ngN14-oKbF0qUeymEIpRlUeop0zCRtyRr-eD040VPtndH7FTj7jDB_bYznZWmQY0NlFnmd5LFYQ3kzr1kiTNpG-6SQNqFmKKtmP1RSqhbG3it1MlpV6aroyGZt-UWg9VW6H5dIlMI4uAh7fsl4Kmc",
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuBgLrZW4J12W6fx6a5AuAzNykK0Nq1e9oOtTmFjYl8n7lh3JWyJLJ1xxjq3YGBR3CYyFg-evsDJeJ_b373S6u4c4Hx7Fd9YtagRK-pF6H81ik829pwzN9C6dmE0HBKTO_eJG4kleLgDKTaTAGqM5bNsRpZTsZDEk_PXWbb_YQ7M8r7IxHWd8Czm7jT_9f9Hq2sQDpt9AzatdMTyRz0hubgriJaTUt1M1GC519WE7KY"
+    ];
+
+    const gradTrack = document.getElementById('graduates-track');
+    const gradDots = document.getElementById('graduates-dots');
+    const gradContainer = document.getElementById('graduates-slider-container');
+    const totalGrad = graduateImages.length;
+    // Clone slides before and after for seamless infinite loop
+    const clonedGradImages = [...graduateImages, ...graduateImages, ...graduateImages];
+    let gradIndex = totalGrad; // start at middle set
+
+    clonedGradImages.forEach((src, i) => {
+      const slide = document.createElement('div');
+      slide.className = "grad-slide w-[80%] md:w-1/2 lg:w-1/3 shrink-0 px-2.5 transition-all duration-500";
+      slide.innerHTML = `
+        <div class="rounded-[24px] overflow-hidden shadow-xl aspect-[4/3] bg-[#0B1B2B]">
+          <img src="${src}" alt="DIVERTEK IT graduate ${(i % totalGrad) + 1}" class="w-full h-full object-cover"/>
+        </div>
+      `;
+      gradTrack.appendChild(slide);
+    });
+
+    function getGradVisibleCount() {
+      if (window.innerWidth >= 1024) return 3;
+      if (window.innerWidth >= 768) return 2;
+      return 1;
+    }
+
+    function updateGradSlider(animate = true) {
+      const slides = gradTrack.querySelectorAll('.grad-slide');
+      const visible = getGradVisibleCount();
+      const slideWidthPercent = window.innerWidth >= 1024 ? (100 / 3) : (window.innerWidth >= 768 ? 50 : 80);
+      const centerOffset = window.innerWidth >= 1024 ? 1 : 0; // center slide is index + 1 on 3-col desktop
+
+      gradTrack.style.transition = animate ? 'transform 500ms ease-out' : 'none';
+      const translatePercent = gradIndex * slideWidthPercent;
+      gradTrack.style.transform = `translateX(-${translatePercent}%)`;
+
+      const activeCenterIdx = gradIndex + centerOffset;
+      slides.forEach((slide, idx) => {
+        if (idx === activeCenterIdx) {
+          slide.classList.remove('scale-90', 'opacity-55');
+          slide.classList.add('scale-100', 'opacity-100', 'z-10');
+        } else {
+          slide.classList.add('scale-90', 'opacity-55');
+          slide.classList.remove('scale-100', 'opacity-100', 'z-10');
+        }
+      });
+
+      // Update dots
+      const realIdx = ((gradIndex % totalGrad) + totalGrad) % totalGrad;
+      gradDots.innerHTML = '';
+      for (let i = 0; i < totalGrad; i++) {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.ariaLabel = `Graduate slide ${i + 1}`;
+        dot.className = `h-2 rounded-full transition-all ${i === realIdx ? 'w-6 bg-[#1AD2F0]' : 'w-2 bg-white/30'}`;
+        dot.addEventListener('click', () => {
+          gradIndex = totalGrad + i;
+          updateGradSlider(true);
+        });
+        gradDots.appendChild(dot);
+      }
+    }
+
+    gradTrack.addEventListener('transitionend', () => {
+      if (gradIndex >= totalGrad * 2) {
+        gradIndex = totalGrad;
+        updateGradSlider(false);
+      } else if (gradIndex < totalGrad) {
+        gradIndex = totalGrad + (gradIndex % totalGrad);
+        updateGradSlider(false);
+      }
+    });
+
+    document.getElementById('graduates-prev').addEventListener('click', () => {
+      gradIndex--;
+      updateGradSlider(true);
+    });
+    document.getElementById('graduates-next').addEventListener('click', () => {
+      gradIndex++;
+      updateGradSlider(true);
+    });
+
+    let gradAutoplay = setInterval(() => {
+      gradIndex++;
+      updateGradSlider(true);
+    }, 3000);
+
+    gradContainer.addEventListener('mouseenter', () => clearInterval(gradAutoplay));
+    gradContainer.addEventListener('mouseleave', () => {
+      gradAutoplay = setInterval(() => {
+        gradIndex++;
+        updateGradSlider(true);
+      }, 3000);
+    });
+    window.addEventListener('resize', () => updateGradSlider(false));
+    updateGradSlider(false);
+
+    // Testimonials Data
+    const testimonials = [
+      { name: "Mohamed K.", role: "Cybersecurity Analyst", quote: "Driving Uber before DIVERTEK, the Security+ training and labs gave me the skills to land a stable role as a Cybersecurity Analyst within a month." },
+      { name: "Sara M.", role: "Cybersecurity Support Specialist", quote: "Unsure about working in Tech, DIVERTEK believed in me. With Security+ prep and guidance, I landed my first Cybersecurity Support role." },
+      { name: "Amina H.", role: "Junior SOC Analyst", quote: "At home with no clear direction until a DIVERTEK workshop opened my eyes. With Security+ training and support, I started my first SOC Analyst role in just three weeks." },
+      { name: "Khalid M.", role: "IT Service Desk Technician", quote: "Lifting boxes in a warehouse before DIVERTEK, A+ training and coaching helped me land my first Service Desk role and start a career." },
+      { name: "Adam S.", role: "IT Support Specialist", quote: "Working retail with no IT experience, the A+ certification and labs helped me get interviews and land my first IT support role." }
+    ];
+
+    const testimonialsTrack = document.getElementById('testimonials-track');
+    let testimonialIndex = 0;
+
+    testimonials.forEach((item) => {
+      const card = document.createElement('div');
+      card.className = "w-full lg:w-1/2 shrink-0 px-3 flex flex-col justify-between";
+      card.innerHTML = `
+        <div class="bg-white rounded-[16px] p-7 shadow-[0_15px_40px_rgba(11,27,43,0.06)] flex-1 flex flex-col">
+          <span class="material-symbols-outlined text-4xl text-[#0B9D8F] mb-3 leading-none">format_quote</span>
+          <p class="font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700">"${item.quote}"</p>
+        </div>
+        <div class="flex items-center gap-3.5 mt-5 px-2">
+          <div class="w-12 h-12 rounded-full bg-white text-[#0B9D8F] shadow-sm flex items-center justify-center font-['Outfit'] font-bold text-[20px] shrink-0 border border-[#0B9D8F]/20">
+            ${item.name.charAt(0)}
+          </div>
+          <div>
+            <h4 class="font-['Outfit'] text-[20px] font-bold text-[#0B1B2B]">${item.name}</h4>
+            <p class="font-['DM_Sans'] text-[13px] text-[#6b7b70]">${item.role}</p>
+          </div>
+        </div>
+      `;
+      testimonialsTrack.appendChild(card);
+    });
+
+    function updateTestimonialSlider() {
+      const visible = window.innerWidth >= 1024 ? 2 : 1;
+      const maxIndex = testimonials.length - visible;
+      if (testimonialIndex > maxIndex) testimonialIndex = 0;
+      if (testimonialIndex < 0) testimonialIndex = maxIndex;
+      testimonialsTrack.style.transform = `translateX(-${(100 / visible) * testimonialIndex}%)`;
+    }
+
+    document.getElementById('testimonial-prev').addEventListener('click', () => { testimonialIndex--; updateTestimonialSlider(); });
+    document.getElementById('testimonial-next').addEventListener('click', () => { testimonialIndex++; updateTestimonialSlider(); });
+    window.addEventListener('resize', updateTestimonialSlider);
+
+    // FAQ Data
+    const faqs = [
+      { q: "Which certifications can I earn at DIVERTEK?", a: "Our programs prepare you for industry-recognized certifications from CompTIA (such as A+ and Security+), Cisco, and Microsoft 365." },
+      { q: "Are CompTIA and Cisco certifications accepted by the Government of Canada?", a: "CompTIA and Cisco certifications are recognized worldwide by employers. Contact us to learn how they fit your career goals." },
+      { q: "Does DIVERTEK provide hands-on labs for Cisco, Ethical Hacking, and Penetration Testing?", a: "Yes. Every track blends hands-on labs with real-world projects." },
+      { q: "How does DIVERTEK prepare me for the job market beyond technical training?", a: "You work 1-on-1 with IT professionals to build a real portfolio, practice mock interviews, and get job-ready." },
+      { q: "Does DIVERTEK offer flexible learning formats?", a: "Yes. Choose evenings, weekends, or full-time, and study in French or English." },
+      { q: "How long do DIVERTEK programs take to complete?", a: "Our accelerated programs run 8-12 weeks." }
+    ];
+
+    const faqContainer = document.getElementById('faq-container');
+    faqs.forEach((faq, idx) => {
+      const isOpen = idx === 0;
+      const item = document.createElement('div');
+      item.className = "rounded-[8px] bg-white border border-[#dce2f6] overflow-hidden self-start";
+      item.innerHTML = `
+        <button type="button" class="faq-toggle w-full flex items-center justify-between gap-4 p-5 text-left transition-all ${isOpen ? 'bg-[#0B9D8F] text-white' : 'bg-white text-[#0B1B2B]'}">
+          <span class="font-['Outfit'] text-[18px] font-semibold">${faq.q}</span>
+          <span class="material-symbols-outlined shrink-0 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}">expand_more</span>
+        </button>
+        <div class="faq-body px-5 bg-[#f9f9ff] ${isOpen ? 'py-4 block' : 'hidden'} font-['DM_Sans'] text-[15px] leading-[1.6] text-gray-700">
+          ${faq.a}
+        </div>
+      `;
+      const btn = item.querySelector('.faq-toggle');
+      const body = item.querySelector('.faq-body');
+      const icon = item.querySelector('.material-symbols-outlined');
+      btn.addEventListener('click', () => {
+        const currentlyOpen = !body.classList.contains('hidden');
+        if (currentlyOpen) {
+          body.classList.add('hidden');
+          body.classList.remove('py-4');
+          btn.classList.remove('bg-[#0B9D8F]', 'text-white');
+          btn.classList.add('bg-white', 'text-[#0B1B2B]');
+          icon.classList.remove('rotate-180');
+        } else {
+          body.classList.remove('hidden');
+          body.classList.add('py-4');
+          btn.classList.add('bg-[#0B9D8F]', 'text-white');
+          btn.classList.remove('bg-white', 'text-[#0B1B2B]');
+          icon.classList.add('rotate-180');
+        }
+      });
+      faqContainer.appendChild(item);
+    });
+
+    // Scroll Reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal-on-scroll').forEach(el => observer.observe(el));
+
+    // Scroll to Top
+    const scrollTopBtn = document.getElementById('scroll-to-top');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) {
+        scrollTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+      } else {
+        scrollTopBtn.classList.add('opacity-0', 'pointer-events-none');
+      }
+    });
+    scrollTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+
+
+</body></html>
